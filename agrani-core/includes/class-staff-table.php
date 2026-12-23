@@ -19,15 +19,15 @@ class Agrani_Staff_Table extends WP_List_Table {
 
 	public function get_columns() {
 		return array(
-			'name'        => 'Full name',
-			'photo'       => 'Photo',
-			'designation' => 'Designation',
-			'role'        => 'WordPress role',
-			'department'  => 'Department',
-			'status'      => 'Profile status',
-			'news'        => 'Published news',
-			'url'         => 'Profile URL',
-			'qr'          => 'QR code',
+			'name'        => __( 'Full name', 'agrani-core' ),
+			'photo'       => __( 'Photo', 'agrani-core' ),
+			'designation' => __( 'Designation', 'agrani-core' ),
+			'role'        => __( 'WordPress role', 'agrani-core' ),
+			'department'  => __( 'Department', 'agrani-core' ),
+			'status'      => __( 'Profile status', 'agrani-core' ),
+			'news'        => __( 'Published news', 'agrani-core' ),
+			'url'         => __( 'Profile URL', 'agrani-core' ),
+			'qr'          => __( 'QR code', 'agrani-core' ),
 		);
 	}
 
@@ -89,9 +89,9 @@ class Agrani_Staff_Table extends WP_List_Table {
 		global $wpdb;
 		$departments = $wpdb->get_col( $wpdb->prepare( "SELECT DISTINCT meta_value FROM $wpdb->usermeta WHERE meta_key = %s AND meta_value <> '' ORDER BY meta_value", Agrani_Staff::PREFIX . 'department' ) );
 		$filters     = array(
-			'staff_role' => array( 'All roles', array_map( 'translate_user_role', wp_roles()->get_names() ) ),
-			'department' => array( 'All departments', $departments ? array_combine( $departments, $departments ) : array() ),
-			'state'      => array( 'All statuses', array( 'public' => 'Public', 'private' => 'Private', 'hidden' => 'Hidden', 'draft' => 'Draft' ) ),
+			'staff_role' => array( __( 'All roles', 'agrani-core' ), array_map( 'translate_user_role', wp_roles()->get_names() ) ),
+			'department' => array( __( 'All departments', 'agrani-core' ), $departments ? array_combine( $departments, $departments ) : array() ),
+			'state'      => array( __( 'All statuses', 'agrani-core' ), array( 'public' => __( 'Public', 'agrani-core' ), 'private' => __( 'Private', 'agrani-core' ), 'hidden' => __( 'Hidden', 'agrani-core' ), 'draft' => __( 'Draft', 'agrani-core' ) ) ),
 		);
 		echo '<div class="alignleft actions">';
 		foreach ( $filters as $name => $filter ) {
@@ -101,13 +101,13 @@ class Agrani_Staff_Table extends WP_List_Table {
 			}
 			echo '</select>';
 		}
-		submit_button( 'Filter', '', '', false );
+		submit_button( __( 'Filter', 'agrani-core' ), '', '', false );
 		echo '</div>';
 	}
 
 	public function no_items() {
-		echo 'No staff profiles match. ';
-		echo '<a href="' . esc_url( admin_url( 'admin.php?page=agrani-staff-add' ) ) . '">Add a staff member</a>';
+		echo esc_html__( 'No staff profiles match.', 'agrani-core' ) . ' ';
+		echo '<a href="' . esc_url( admin_url( 'admin.php?page=agrani-staff-add' ) ) . '">' . esc_html__( 'Add a staff member', 'agrani-core' ) . '</a>';
 	}
 
 	protected function column_name( $user ) {
@@ -116,7 +116,7 @@ class Agrani_Staff_Table extends WP_List_Table {
 			return '<strong>' . $name . '</strong>';
 		}
 		$url = esc_url( Agrani_Admin::url( array( 'user' => $user->ID ) ) );
-		return '<strong><a href="' . $url . '">' . $name . '</a></strong>' . $this->row_actions( array( 'edit' => '<a href="' . $url . '">Edit</a>' ), true );
+		return '<strong><a href="' . $url . '">' . $name . '</a></strong>' . $this->row_actions( array( 'edit' => '<a href="' . $url . '">' . esc_html__( 'Edit', 'agrani-core' ) . '</a>' ), true );
 	}
 
 	protected function column_photo( $user ) {
@@ -130,10 +130,14 @@ class Agrani_Staff_Table extends WP_List_Table {
 
 	protected function column_status( $user ) {
 		if ( 'approved' !== Agrani_Staff::get( $user->ID, 'status' ) ) {
-			return '<span class="agrani-state">Draft</span>';
+			return '<span class="agrani-state">' . esc_html__( 'Draft', 'agrani-core' ) . '</span>';
 		}
 		$visibility = Agrani_Staff::get( $user->ID, 'visibility' );
-		return '<span class="agrani-state agrani-state--' . esc_attr( $visibility ) . '">' . esc_html( ucfirst( $visibility ) ) . '</span>';
+		return '<span class="agrani-state agrani-state--' . esc_attr( $visibility ) . '">' . esc_html( self::short_states()[ $visibility ] ?? '' ) . '</span>';
+	}
+
+	private static function short_states() {
+		return array( 'public' => __( 'Public', 'agrani-core' ), 'private' => __( 'Private', 'agrani-core' ), 'hidden' => __( 'Hidden', 'agrani-core' ) );
 	}
 
 	protected function column_news( $user ) {
@@ -153,8 +157,8 @@ class Agrani_Staff_Table extends WP_List_Table {
 			return '—';
 		}
 		return Agrani_Access::can_edit( $user->ID )
-			? '<a class="button button-small" href="' . esc_url( Agrani_Admin::url( array( 'user' => $user->ID ) ) . '#qr' ) . '">View QR code</a>'
-			: 'Available';
+			? '<a class="button button-small" href="' . esc_url( Agrani_Admin::url( array( 'user' => $user->ID ) ) . '#qr' ) . '">' . esc_html__( 'View QR code', 'agrani-core' ) . '</a>'
+			: __( 'Available', 'agrani-core' );
 	}
 
 	protected function column_default( $user, $column ) {

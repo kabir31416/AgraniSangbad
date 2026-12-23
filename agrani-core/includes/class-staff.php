@@ -16,46 +16,46 @@ class Agrani_Staff {
 	/** Profile fields: key => [ label, type, group, help ]. */
 	public static function fields() {
 		return array(
-			'photo_id'      => array( 'Profile photo', 'image', 'Basic information', '' ),
-			'full_name'     => array( 'Full name', 'text', 'Basic information', 'Shown on the byline. Leave empty to use the WordPress display name.' ),
-			'name_bn'       => array( 'Bengali name', 'text', 'Basic information', '' ),
-			'name_en'       => array( 'English name', 'text', 'Basic information', '' ),
-			'staff_type'    => array( 'Staff type', 'type', 'Basic information', 'For internal organisation only. Not shown publicly.' ),
-			'designation'   => array( 'Public designation', 'text', 'Basic information', 'The public job title, e.g. সম্পাদক ও প্রকাশক. Independent of the WordPress role.' ),
-			'department'    => array( 'Department', 'department', 'Basic information', '' ),
-			'short_bio'     => array( 'Short biography', 'textarea', 'Basic information', 'Shown under every article and at the top of the profile.' ),
-			'long_bio'      => array( 'Detailed biography', 'html', 'Basic information', '' ),
+			'photo_id'      => array( __( 'Profile photo', 'agrani-core' ), 'image', __( 'Basic information', 'agrani-core' ), '' ),
+			'full_name'     => array( __( 'Full name', 'agrani-core' ), 'text', __( 'Basic information', 'agrani-core' ), __( 'Shown on the byline. Leave empty to use the WordPress display name.', 'agrani-core' ) ),
+			'name_bn'       => array( __( 'Bengali name', 'agrani-core' ), 'text', __( 'Basic information', 'agrani-core' ), '' ),
+			'name_en'       => array( __( 'English name', 'agrani-core' ), 'text', __( 'Basic information', 'agrani-core' ), '' ),
+			'staff_type'    => array( __( 'Staff type', 'agrani-core' ), 'type', __( 'Basic information', 'agrani-core' ), __( 'For internal organisation only. Not shown publicly.', 'agrani-core' ) ),
+			'designation'   => array( __( 'Public designation', 'agrani-core' ), 'text', __( 'Basic information', 'agrani-core' ), __( 'The public job title, e.g. সম্পাদক ও প্রকাশক. Independent of the WordPress role.', 'agrani-core' ) ),
+			'department'    => array( __( 'Department', 'agrani-core' ), 'department', __( 'Basic information', 'agrani-core' ), '' ),
+			'short_bio'     => array( __( 'Short biography', 'agrani-core' ), 'textarea', __( 'Basic information', 'agrani-core' ), __( 'Shown under every article and at the top of the profile.', 'agrani-core' ) ),
+			'long_bio'      => array( __( 'Detailed biography', 'agrani-core' ), 'html', __( 'Basic information', 'agrani-core' ), '' ),
 
-			'organization'  => array( 'Organization', 'text', 'Professional information', '' ),
-			'position'      => array( 'Position', 'text', 'Professional information', '' ),
-			'joining_date'  => array( 'Joining date', 'date', 'Professional information', '' ),
-			'location'      => array( 'Reporting location', 'text', 'Professional information', '' ),
-			'experience'    => array( 'Professional experience', 'textarea', 'Professional information', '' ),
-			'expertise'     => array( 'Areas of expertise', 'text', 'Professional information', 'Separate with commas.' ),
-			'qualification' => array( 'Qualifications', 'textarea', 'Professional information', '' ),
+			'organization'  => array( __( 'Organization', 'agrani-core' ), 'text', __( 'Professional information', 'agrani-core' ), '' ),
+			'position'      => array( __( 'Position', 'agrani-core' ), 'text', __( 'Professional information', 'agrani-core' ), '' ),
+			'joining_date'  => array( __( 'Joining date', 'agrani-core' ), 'date', __( 'Professional information', 'agrani-core' ), '' ),
+			'location'      => array( __( 'Reporting location', 'agrani-core' ), 'text', __( 'Professional information', 'agrani-core' ), '' ),
+			'experience'    => array( __( 'Professional experience', 'agrani-core' ), 'textarea', __( 'Professional information', 'agrani-core' ), '' ),
+			'expertise'     => array( __( 'Areas of expertise', 'agrani-core' ), 'text', __( 'Professional information', 'agrani-core' ), __( 'Separate with commas.', 'agrani-core' ) ),
+			'qualification' => array( __( 'Qualifications', 'agrani-core' ), 'textarea', __( 'Professional information', 'agrani-core' ), '' ),
 
-			'facebook'      => array( 'Facebook', 'url', 'Public contact and social links', '' ),
-			'linkedin'      => array( 'LinkedIn', 'url', 'Public contact and social links', '' ),
-			'twitter'       => array( 'X / Twitter', 'url', 'Public contact and social links', '' ),
-			'instagram'     => array( 'Instagram', 'url', 'Public contact and social links', '' ),
-			'website'       => array( 'Personal website', 'url', 'Public contact and social links', '' ),
-			'public_email'  => array( 'Public professional email', 'email', 'Public contact and social links', 'Will be visible to everyone. The account email is never used.' ),
-			'public_phone'  => array( 'Public contact number', 'text', 'Public contact and social links', 'Will be visible to everyone.' ),
+			'facebook'      => array( __( 'Facebook', 'agrani-core' ), 'url', __( 'Public contact and social links', 'agrani-core' ), '' ),
+			'linkedin'      => array( __( 'LinkedIn', 'agrani-core' ), 'url', __( 'Public contact and social links', 'agrani-core' ), '' ),
+			'twitter'       => array( __( 'X / Twitter', 'agrani-core' ), 'url', __( 'Public contact and social links', 'agrani-core' ), '' ),
+			'instagram'     => array( __( 'Instagram', 'agrani-core' ), 'url', __( 'Public contact and social links', 'agrani-core' ), '' ),
+			'website'       => array( __( 'Personal website', 'agrani-core' ), 'url', __( 'Public contact and social links', 'agrani-core' ), '' ),
+			'public_email'  => array( __( 'Public professional email', 'agrani-core' ), 'email', __( 'Public contact and social links', 'agrani-core' ), __( 'Will be visible to everyone. The account email is never used.', 'agrani-core' ) ),
+			'public_phone'  => array( __( 'Public contact number', 'agrani-core' ), 'text', __( 'Public contact and social links', 'agrani-core' ), __( 'Will be visible to everyone.', 'agrani-core' ) ),
 		);
 	}
 
 	public static function visibilities() {
 		return array(
-			'public'  => 'Public – full profile page and QR code',
-			'private' => 'Private – name and published news only',
-			'hidden'  => 'Hidden – profile URL returns “not found”',
+			'public'  => __( 'Public – full profile page and QR code', 'agrani-core' ),
+			'private' => __( 'Private – name and published news only', 'agrani-core' ),
+			'hidden'  => __( 'Hidden – profile URL returns “not found”', 'agrani-core' ),
 		);
 	}
 
 	public static function statuses() {
 		return array(
-			'draft'    => 'Draft',
-			'approved' => 'Approved',
+			'draft'    => __( 'Draft', 'agrani-core' ),
+			'approved' => __( 'Approved', 'agrani-core' ),
 		);
 	}
 
@@ -65,8 +65,11 @@ class Agrani_Staff {
 			array(
 				'allow_editors' => 0,
 				'departments'   => array( 'সম্পাদকীয়', 'বার্তা', 'প্রতিবেদন', 'ক্রীড়া', 'অনলাইন', 'আলোকচিত্র' ),
-				'types'         => array( 'Administrator', 'Editor', 'Author', 'Reporter', 'Staff' ),
-				'card_logo_id'  => 0,
+				'types'         => array( 'প্রশাসক', 'সম্পাদক', 'লেখক', 'প্রতিবেদক', 'স্টাফ' ),
+				'card_logo_id'   => 0,
+				'language'       => 'bn',
+				'white_label'    => 1,
+				'share_image_id' => 0,
 			)
 		);
 	}
@@ -151,13 +154,13 @@ class Agrani_Staff {
 		if ( '' === $slug ) {
 			$slug = $user->user_nicename;
 		} elseif ( $slug !== $user->user_nicename && ! preg_match( '/^[a-z0-9]+(-[a-z0-9]+)*$/', $slug ) ) {
-			return new WP_Error( 'slug_format', 'The profile slug may contain only lowercase English letters, numbers and single hyphens.' );
+			return new WP_Error( 'slug_format', __( 'The profile slug may contain only lowercase English letters, numbers and single hyphens.', 'agrani-core' ) );
 		}
 
 		$by_nicename = get_user_by( 'slug', $slug );
 		$by_custom   = self::user_by_slug( $slug );
 		if ( ( $by_nicename && (int) $by_nicename->ID !== $user->ID ) || ( $by_custom && $by_custom !== $user->ID ) ) {
-			return new WP_Error( 'slug_taken', 'That profile slug belongs, or used to belong, to another person.' );
+			return new WP_Error( 'slug_taken', __( 'That profile slug belongs, or used to belong, to another person.', 'agrani-core' ) );
 		}
 
 		if ( $current !== $user->user_nicename ) {
@@ -189,19 +192,19 @@ class Agrani_Staff {
 				if ( ! $id ) {
 					return '';
 				}
-				return wp_attachment_is_image( $id ) ? (string) $id : new WP_Error( $key, 'The profile photo must be an image from the media library.' );
+				return wp_attachment_is_image( $id ) ? (string) $id : new WP_Error( $key, __( 'The profile photo must be an image from the media library.', 'agrani-core' ) );
 			case 'textarea':
 				return sanitize_textarea_field( $value );
 			case 'html':
 				return wp_kses_post( $value );
 			case 'url':
 				$url = esc_url_raw( $value, array( 'http', 'https' ) );
-				return ( $url && wp_parse_url( $url, PHP_URL_HOST ) ) ? $url : new WP_Error( $key, $label . ' must be a full web address starting with https://' );
+				return ( $url && wp_parse_url( $url, PHP_URL_HOST ) ) ? $url : new WP_Error( $key, sprintf( /* translators: %s: field name */ __( '%s: enter a full web address starting with https://', 'agrani-core' ), $label ) );
 			case 'email':
-				return is_email( $value ) ? sanitize_email( $value ) : new WP_Error( $key, $label . ' is not a valid email address.' );
+				return is_email( $value ) ? sanitize_email( $value ) : new WP_Error( $key, sprintf( /* translators: %s: field name */ __( '%s: this is not a valid email address.', 'agrani-core' ), $label ) );
 			case 'date':
 				$date = DateTime::createFromFormat( '!Y-m-d', $value );
-				return ( $date && $date->format( 'Y-m-d' ) === $value ) ? $value : new WP_Error( $key, $label . ' is not a valid date.' );
+				return ( $date && $date->format( 'Y-m-d' ) === $value ) ? $value : new WP_Error( $key, sprintf( /* translators: %s: field name */ __( '%s: this is not a valid date.', 'agrani-core' ), $label ) );
 			default:
 				return sanitize_text_field( $value );
 		}

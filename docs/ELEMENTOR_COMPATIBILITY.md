@@ -18,6 +18,10 @@ The live homepage uses SmartMag's own blocks: a feature grid, a grid, news-focus
 
 **These will not look identical.** Not supported: filter tabs, carousels, pagination inside blocks, post-format filtering, and sorting by views or rating (uses date instead).
 
+## Fonts
+
+Elementor text is shown in SolaimanLipi, and Elementor's Google Fonts are not loaded. See `SOLAIMANLIPI_FONT_SETUP.md`.
+
 ## New work
 
 Use the **Agrani News** block, in the "Agrani Sangbad" group. Imported blocks remain editable but are not offered for new use.
@@ -25,5 +29,5 @@ Use the **Agrani News** block, in the "Agrani Sangbad" group. Imported blocks re
 ## Templates and footer
 
 - Pages built in Elementor, or using SmartMag's page-builder templates, are shown full width without a title.
-- Extra templates: Full width, Blank canvas. Elementor's own Canvas and Full Width templates also work.
+- Extra templates: Full width, Blank canvas, News homepage (built by the theme, without Elementor). Elementor's own Canvas and Full Width templates also work.
 - The Elementor footer selected in SmartMag's options is rendered as is. After `sphere-core` is off it cannot be edited until it is rebuilt, for example as footer widgets.

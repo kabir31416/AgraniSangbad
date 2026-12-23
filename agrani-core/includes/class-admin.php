@@ -20,11 +20,11 @@ class Agrani_Admin {
 
 	public static function menu() {
 		$hooks   = array();
-		$hooks[] = add_menu_page( 'Staff Management', 'Agrani Core', 'agrani_manage_staff', self::PAGE, array( __CLASS__, 'page_staff' ), 'dashicons-id-alt', 71 );
-		add_submenu_page( self::PAGE, 'Staff Management', 'All Staff', 'agrani_manage_staff', self::PAGE, array( __CLASS__, 'page_staff' ) );
-		$hooks[] = add_submenu_page( self::PAGE, 'Add New Staff', 'Add New Staff', 'agrani_manage_staff', 'agrani-staff-add', array( __CLASS__, 'page_add' ) );
-		add_submenu_page( self::PAGE, 'Staff Settings', 'Staff Settings', 'agrani_staff_settings', 'agrani-staff-settings', array( __CLASS__, 'page_settings' ) );
-		add_submenu_page( self::PAGE, 'Site Snapshot', 'Site Snapshot', 'agrani_staff_settings', 'agrani-snapshot', array( __CLASS__, 'page_snapshot' ) );
+		$hooks[] = add_menu_page( __( 'Staff Management', 'agrani-core' ), 'Agrani Core', 'agrani_manage_staff', self::PAGE, array( __CLASS__, 'page_staff' ), 'dashicons-id-alt', 71 );
+		add_submenu_page( self::PAGE, __( 'Staff Management', 'agrani-core' ), __( 'All Staff', 'agrani-core' ), 'agrani_manage_staff', self::PAGE, array( __CLASS__, 'page_staff' ) );
+		$hooks[] = add_submenu_page( self::PAGE, __( 'Add New Staff', 'agrani-core' ), __( 'Add New Staff', 'agrani-core' ), 'agrani_manage_staff', 'agrani-staff-add', array( __CLASS__, 'page_add' ) );
+		add_submenu_page( self::PAGE, __( 'Staff Settings', 'agrani-core' ), __( 'Staff Settings', 'agrani-core' ), 'agrani_staff_settings', 'agrani-staff-settings', array( __CLASS__, 'page_settings' ) );
+		add_submenu_page( self::PAGE, __( 'Site Snapshot', 'agrani-core' ), __( 'Site Snapshot', 'agrani-core' ), 'agrani_staff_settings', 'agrani-snapshot', array( __CLASS__, 'page_snapshot' ) );
 		foreach ( $hooks as $hook ) {
 			add_action( 'load-' . $hook, array( __CLASS__, 'check_target' ) );
 		}
@@ -47,25 +47,26 @@ class Agrani_Admin {
 		wp_enqueue_style( 'agrani-admin', AGRANI_CORE_URL . 'assets/admin.css', array(), AGRANI_CORE_VERSION );
 		wp_enqueue_script( 'agrani-admin', AGRANI_CORE_URL . 'assets/admin.js', array(), AGRANI_CORE_VERSION, true );
 		wp_enqueue_script( 'agrani-staff-card', AGRANI_CORE_URL . 'assets/staff-card.js', array(), AGRANI_CORE_VERSION, true );
+		wp_localize_script( 'agrani-staff-card', 'agraniStaff', Agrani_QR::messages() );
 	}
 
 	public static function url( $args = array() ) {
 		return add_query_arg( $args, admin_url( 'admin.php?page=' . self::PAGE ) );
 	}
 
-	private static function deny() {
-		wp_die( 'You are not allowed to do that.', '', array( 'response' => 403 ) );
+	public static function deny() {
+		wp_die( __( 'You are not allowed to do that.', 'agrani-core' ), '', array( 'response' => 403 ) );
 	}
 
 	private static function notice_key() {
 		return 'agrani_notice_' . get_current_user_id();
 	}
 
-	private static function notice( $messages, $type ) {
+	public static function notice( $messages, $type ) {
 		set_transient( self::notice_key(), array( $type, (array) $messages ), 60 );
 	}
 
-	private static function show_notice() {
+	public static function show_notice() {
 		$notice = get_transient( self::notice_key() );
 		if ( ! $notice ) {
 			return;
@@ -87,14 +88,14 @@ class Agrani_Admin {
 		$table->prepare_items();
 		?>
 		<div class="wrap">
-			<h1 class="wp-heading-inline">Staff Management</h1>
-			<a class="page-title-action" href="<?php echo esc_url( admin_url( 'admin.php?page=agrani-staff-add' ) ); ?>">Add New Staff</a>
+			<h1 class="wp-heading-inline"><?php esc_html_e( 'Staff Management', 'agrani-core' ); ?></h1>
+			<a class="page-title-action" href="<?php echo esc_url( admin_url( 'admin.php?page=agrani-staff-add' ) ); ?>"><?php esc_html_e( 'Add New Staff', 'agrani-core' ); ?></a>
 			<hr class="wp-header-end">
 			<?php self::show_notice(); ?>
 			<form method="get">
 				<input type="hidden" name="page" value="<?php echo esc_attr( self::PAGE ); ?>">
 				<?php
-				$table->search_box( 'Search by name', 'agrani-staff' );
+				$table->search_box( __( 'Search by name', 'agrani-core' ), 'agrani-staff' );
 				$table->display();
 				?>
 			</form>
@@ -129,26 +130,26 @@ class Agrani_Admin {
 		);
 		?>
 		<div class="wrap">
-			<h1>Add New Staff</h1>
+			<h1><?php esc_html_e( 'Add New Staff', 'agrani-core' ); ?></h1>
 			<?php self::show_notice(); ?>
-			<p>A staff profile is attached to an existing WordPress account, so the person's published news appears on it automatically.</p>
+			<p><?php esc_html_e( 'A staff profile is attached to an existing WordPress account, so that person\'s published news appears on it automatically.', 'agrani-core' ); ?></p>
 			<?php if ( $users ) : ?>
 				<form method="get">
 					<input type="hidden" name="page" value="agrani-staff-add">
-					<label for="agrani-user">Account</label>
+					<label for="agrani-user"><?php esc_html_e( 'Account', 'agrani-core' ); ?></label>
 					<select name="user" id="agrani-user" required>
-						<option value="">Choose…</option>
+						<option value=""><?php esc_html_e( 'Choose…', 'agrani-core' ); ?></option>
 						<?php foreach ( $users as $user ) : ?>
 							<option value="<?php echo (int) $user->ID; ?>"><?php echo esc_html( $user->display_name . ' (' . $user->user_login . ')' ); ?></option>
 						<?php endforeach; ?>
 					</select>
-					<?php submit_button( 'Continue', 'primary', '', false ); ?>
+					<?php submit_button( __( 'Continue', 'agrani-core' ), 'primary', '', false ); ?>
 				</form>
 			<?php else : ?>
-				<p><strong>Every eligible account already has a staff profile.</strong></p>
+				<p><strong><?php esc_html_e( 'Every eligible account already has a staff profile.', 'agrani-core' ); ?></strong></p>
 			<?php endif; ?>
 			<?php if ( current_user_can( 'create_users' ) ) : ?>
-				<p>Is the person new? <a href="<?php echo esc_url( admin_url( 'user-new.php' ) ); ?>">Create their WordPress account</a> first, then return here.</p>
+				<p><?php esc_html_e( 'Is the person new? Create an account first, then return here.', 'agrani-core' ); ?> <a href="<?php echo esc_url( admin_url( 'user-new.php' ) ); ?>"><?php esc_html_e( 'Create their WordPress account', 'agrani-core' ); ?></a></p>
 			<?php endif; ?>
 		</div>
 		<?php
@@ -171,10 +172,10 @@ class Agrani_Admin {
 		$visibility = Agrani_Staff::get( $user_id, 'visibility' ) ?: 'public';
 		?>
 		<div class="wrap agrani-edit">
-			<h1><?php echo esc_html( ( $member ? 'Edit staff: ' : 'New staff profile: ' ) . $user->display_name ); ?></h1>
+			<h1><?php echo esc_html( ( $member ? __( 'Edit staff', 'agrani-core' ) : __( 'New staff profile', 'agrani-core' ) ) . ': ' . $user->display_name ); ?></h1>
 			<?php self::show_notice(); ?>
 			<?php if ( $suggest ) : ?>
-				<div class="notice notice-info inline"><p>Some fields are pre-filled from this person's existing WordPress profile. Check them: nothing is saved or published until you press Save.</p></div>
+				<div class="notice notice-info inline"><p><?php esc_html_e( 'Some fields are pre-filled from the existing WordPress profile. Check them: nothing is saved or published until you press Save.', 'agrani-core' ); ?></p></div>
 			<?php endif; ?>
 			<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
 				<input type="hidden" name="action" value="agrani_staff_save">
@@ -195,36 +196,36 @@ class Agrani_Admin {
 				</div>
 				<div class="agrani-edit__side">
 					<div class="agrani-box">
-						<h2>Publishing</h2>
-						<p><label for="agrani-status">Profile status</label>
+						<h2><?php esc_html_e( 'Publishing', 'agrani-core' ); ?></h2>
+						<p><label for="agrani-status"><?php esc_html_e( 'Profile status', 'agrani-core' ); ?></label>
 							<select name="staff[status]" id="agrani-status"><?php self::options( Agrani_Staff::statuses(), $status ); ?></select></p>
-						<p><label for="agrani-visibility">Visibility</label>
+						<p><label for="agrani-visibility"><?php esc_html_e( 'Visibility', 'agrani-core' ); ?></label>
 							<select name="staff[visibility]" id="agrani-visibility"><?php self::options( Agrani_Staff::visibilities(), $visibility ); ?></select></p>
-						<p class="description">The full profile and QR code appear only when the status is Approved and the visibility is Public.</p>
-						<p><label for="agrani-slug">Profile slug</label>
+						<p class="description"><?php esc_html_e( 'The full profile and QR code appear only when the status is Approved and the visibility is Public.', 'agrani-core' ); ?></p>
+						<p><label for="agrani-slug"><?php esc_html_e( 'Profile slug', 'agrani-core' ); ?></label>
 							<input type="text" name="staff[slug]" id="agrani-slug" value="<?php echo esc_attr( urldecode( Agrani_Staff::slug( $user_id ) ) ); ?>"></p>
-						<p class="description">Previous slugs keep redirecting here, so old links and printed QR codes still work.</p>
-						<?php submit_button( 'Save', 'primary', 'submit', false ); ?>
+						<p class="description"><?php esc_html_e( 'Previous slugs keep redirecting here, so old links and printed QR codes still work.', 'agrani-core' ); ?></p>
+						<?php submit_button( __( 'Save', 'agrani-core' ), 'primary', 'submit', false ); ?>
 					</div>
 					<div class="agrani-box">
-						<h2>Account</h2>
-						<p>WordPress role: <strong><?php echo esc_html( self::role_label( $user ) ); ?></strong><br>
-						Published news: <strong><?php echo (int) count_user_posts( $user_id, 'post', true ); ?></strong></p>
+						<h2><?php esc_html_e( 'Account', 'agrani-core' ); ?></h2>
+						<p><?php esc_html_e( 'WordPress role', 'agrani-core' ); ?>: <strong><?php echo esc_html( self::role_label( $user ) ); ?></strong><br>
+						<?php esc_html_e( 'Published news', 'agrani-core' ); ?>: <strong><?php echo (int) count_user_posts( $user_id, 'post', true ); ?></strong></p>
 						<?php if ( current_user_can( 'edit_user', $user_id ) ) : ?>
-							<p><a href="<?php echo esc_url( get_edit_user_link( $user_id ) ); ?>">Edit WordPress account</a></p>
+							<p><a href="<?php echo esc_url( get_edit_user_link( $user_id ) ); ?>"><?php esc_html_e( 'Edit WordPress account', 'agrani-core' ); ?></a></p>
 						<?php endif; ?>
 						<?php if ( $member ) : ?>
-							<p><a class="agrani-remove" href="<?php echo esc_url( wp_nonce_url( admin_url( 'admin-post.php?action=agrani_staff_remove&user_id=' . $user_id ), 'agrani_staff_remove_' . $user_id ) ); ?>">Remove from staff list</a><br>
-							<span class="description">Keeps the account, the articles and the saved profile details.</span></p>
+							<p><a class="agrani-remove" href="<?php echo esc_url( wp_nonce_url( admin_url( 'admin-post.php?action=agrani_staff_remove&user_id=' . $user_id ), 'agrani_staff_remove_' . $user_id ) ); ?>"><?php esc_html_e( 'Remove from staff list', 'agrani-core' ); ?></a><br>
+							<span class="description"><?php esc_html_e( 'Keeps the account, the articles and the saved profile details.', 'agrani-core' ); ?></span></p>
 						<?php endif; ?>
 					</div>
 					<div class="agrani-box" id="qr">
-						<h2>Profile page and QR code</h2>
+						<h2><?php esc_html_e( 'Profile page and QR code', 'agrani-core' ); ?></h2>
 						<?php if ( $public ) : ?>
 							<p><a href="<?php echo esc_url( get_author_posts_url( $user_id ) ); ?>" target="_blank" rel="noopener"><?php echo esc_html( urldecode( get_author_posts_url( $user_id ) ) ); ?></a></p>
 							<?php echo Agrani_QR::panel( $user_id ); // phpcs:ignore -- escaped at source. ?>
 						<?php else : ?>
-							<p>The QR code appears here once the profile is Approved and Public.</p>
+							<p><?php esc_html_e( 'The QR code appears here once the profile is Approved and Public.', 'agrani-core' ); ?></p>
 						<?php endif; ?>
 					</div>
 				</div>
@@ -251,7 +252,7 @@ class Agrani_Admin {
 				echo '<div class="agrani-photo" data-default="' . esc_url( $default ) . '"><img src="' . esc_url( $url ? $url : $default ) . '" alt="" width="96" height="96">';
 				echo '<input type="hidden" id="' . esc_attr( $id ) . '" name="' . esc_attr( $name ) . '" value="' . esc_attr( $value ) . '">';
 				if ( current_user_can( 'upload_files' ) ) {
-					echo '<button type="button" class="button" data-photo="choose">Choose photo</button> <button type="button" class="button-link" data-photo="clear">Remove</button>';
+					echo '<button type="button" class="button" data-photo="choose">' . esc_html__( 'Choose photo', 'agrani-core' ) . '</button> <button type="button" class="button-link" data-photo="clear">' . esc_html__( 'Remove', 'agrani-core' ) . '</button>';
 				}
 				echo '</div>';
 				break;
@@ -300,9 +301,9 @@ class Agrani_Admin {
 		$data   = isset( $_POST['staff'] ) && is_array( $_POST['staff'] ) ? wp_unslash( $_POST['staff'] ) : array(); // phpcs:ignore -- cleaned per field in Agrani_Staff::sanitize().
 		$errors = Agrani_Staff::save( $user_id, $data );
 		if ( $errors ) {
-			self::notice( array_merge( array( 'Saved, except for the following:' ), $errors ), 'warning' );
+			self::notice( array_merge( array( __( 'Saved, except for the following:', 'agrani-core' ) ), $errors ), 'warning' );
 		} else {
-			self::notice( 'Staff profile saved.', 'success' );
+			self::notice( __( 'Staff profile saved.', 'agrani-core' ), 'success' );
 		}
 		wp_safe_redirect( self::url( array( 'user' => $user_id ) ) );
 		exit;
@@ -315,7 +316,7 @@ class Agrani_Admin {
 			self::deny();
 		}
 		update_user_meta( $user_id, Agrani_Staff::MEMBER, '0' );
-		self::notice( 'Removed from the staff list. The account and articles are unchanged.', 'success' );
+		self::notice( __( 'Removed from the staff list. The account and articles are unchanged.', 'agrani-core' ), 'success' );
 		wp_safe_redirect( self::url() );
 		exit;
 	}
@@ -326,24 +327,33 @@ class Agrani_Admin {
 		$settings = Agrani_Staff::settings();
 		?>
 		<div class="wrap">
-			<h1>Staff Settings</h1>
+			<h1><?php esc_html_e( 'Staff Settings', 'agrani-core' ); ?></h1>
 			<?php self::show_notice(); ?>
 			<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
 				<input type="hidden" name="action" value="agrani_staff_settings">
 				<?php wp_nonce_field( 'agrani_staff_settings' ); ?>
 				<table class="form-table" role="presentation">
-					<tr><th scope="row">Editors</th><td><label><input type="checkbox" name="allow_editors" value="1" <?php checked( $settings['allow_editors'] ); ?>> Allow Editors to manage staff profiles</label>
-						<p class="description">Editors can never edit an Administrator's profile or change these settings.</p></td></tr>
-					<tr><th scope="row"><label for="agrani-departments-list">Departments</label></th><td><textarea class="regular-text" rows="7" id="agrani-departments-list" name="departments"><?php echo esc_textarea( implode( "\n", $settings['departments'] ) ); ?></textarea><p class="description">One per line.</p></td></tr>
-					<tr><th scope="row"><label for="agrani-types">Staff types</label></th><td><textarea class="regular-text" rows="6" id="agrani-types" name="types"><?php echo esc_textarea( implode( "\n", $settings['types'] ) ); ?></textarea><p class="description">One per line.</p></td></tr>
-					<tr><th scope="row">QR card logo</th><td>
+					<tr><th scope="row"><?php esc_html_e( 'Editors', 'agrani-core' ); ?></th><td><label><input type="checkbox" name="allow_editors" value="1" <?php checked( $settings['allow_editors'] ); ?>> <?php esc_html_e( 'Allow Editors to manage staff profiles', 'agrani-core' ); ?></label>
+						<p class="description"><?php esc_html_e( 'Editors can never edit an administrator profile or change these settings.', 'agrani-core' ); ?></p></td></tr>
+					<tr><th scope="row"><label for="agrani-language"><?php esc_html_e( 'Interface language', 'agrani-core' ); ?></label></th><td><select id="agrani-language" name="language"><?php self::options( array( 'bn' => __( 'Bengali', 'agrani-core' ), 'site' => __( 'Same as the WordPress site language', 'agrani-core' ) ), $settings['language'] ); ?></select>
+						<p class="description"><?php esc_html_e( 'Applies to the public site and the sign-in screen. Each person\'s own dashboard language is respected.', 'agrani-core' ); ?></p></td></tr>
+					<tr><th scope="row"><?php esc_html_e( 'Dashboard branding', 'agrani-core' ); ?></th><td><label><input type="checkbox" name="white_label" value="1" <?php checked( $settings['white_label'] ); ?>> <?php esc_html_e( 'Use Agrani Sangbad branding and newsroom widgets', 'agrani-core' ); ?></label></td></tr>
+					<tr><th scope="row"><?php esc_html_e( 'Default sharing image', 'agrani-core' ); ?></th><td>
+						<?php $share = $settings['share_image_id'] ? wp_get_attachment_image_url( $settings['share_image_id'], 'medium' ) : ''; ?>
+						<div class="agrani-photo agrani-photo--logo" data-default=""><img src="<?php echo esc_url( $share ); ?>" alt=""<?php echo $share ? '' : ' hidden'; ?>>
+							<input type="hidden" name="share_image_id" value="<?php echo (int) $settings['share_image_id']; ?>">
+							<button type="button" class="button" data-photo="choose"><?php esc_html_e( 'Choose photo', 'agrani-core' ); ?></button> <button type="button" class="button-link" data-photo="clear"><?php esc_html_e( 'Remove', 'agrani-core' ); ?></button></div>
+						<p class="description"><?php esc_html_e( 'Shown on Facebook and elsewhere for news without a featured image. Best at 1200×630.', 'agrani-core' ); ?></p></td></tr>
+					<tr><th scope="row"><label for="agrani-departments-list"><?php esc_html_e( 'Departments', 'agrani-core' ); ?></label></th><td><textarea class="regular-text" rows="7" id="agrani-departments-list" name="departments"><?php echo esc_textarea( implode( "\n", $settings['departments'] ) ); ?></textarea><p class="description"><?php esc_html_e( 'One per line.', 'agrani-core' ); ?></p></td></tr>
+					<tr><th scope="row"><label for="agrani-types"><?php esc_html_e( 'Staff types', 'agrani-core' ); ?></label></th><td><textarea class="regular-text" rows="6" id="agrani-types" name="types"><?php echo esc_textarea( implode( "\n", $settings['types'] ) ); ?></textarea><p class="description"><?php esc_html_e( 'One per line.', 'agrani-core' ); ?></p></td></tr>
+					<tr><th scope="row"><?php esc_html_e( 'QR card logo', 'agrani-core' ); ?></th><td>
 						<?php $logo = $settings['card_logo_id'] ? wp_get_attachment_image_url( $settings['card_logo_id'], 'medium' ) : ''; ?>
 						<div class="agrani-photo agrani-photo--logo" data-default=""><img src="<?php echo esc_url( $logo ); ?>" alt=""<?php echo $logo ? '' : ' hidden'; ?>>
 							<input type="hidden" name="card_logo_id" value="<?php echo (int) $settings['card_logo_id']; ?>">
-							<button type="button" class="button" data-photo="choose">Choose logo</button> <button type="button" class="button-link" data-photo="clear">Remove</button></div>
-						<p class="description">Leave empty to use the site logo from the Customizer, or the site name if there is none.</p></td></tr>
+							<button type="button" class="button" data-photo="choose"><?php esc_html_e( 'Choose logo', 'agrani-core' ); ?></button> <button type="button" class="button-link" data-photo="clear"><?php esc_html_e( 'Remove', 'agrani-core' ); ?></button></div>
+						<p class="description"><?php esc_html_e( 'Leave empty to use the site logo from the Customizer, or the site name if there is none.', 'agrani-core' ); ?></p></td></tr>
 				</table>
-				<?php submit_button(); ?>
+				<?php submit_button( __( 'Save', 'agrani-core' ) ); ?>
 			</form>
 		</div>
 		<?php
@@ -358,18 +368,24 @@ class Agrani_Admin {
 			$text = isset( $_POST[ $key ] ) && is_string( $_POST[ $key ] ) ? sanitize_textarea_field( wp_unslash( $_POST[ $key ] ) ) : ''; // phpcs:ignore
 			return array_values( array_unique( array_filter( array_map( 'trim', explode( "\n", $text ) ) ) ) );
 		};
-		$logo = isset( $_POST['card_logo_id'] ) ? absint( $_POST['card_logo_id'] ) : 0;
+		$image = function ( $key ) {
+			$id = isset( $_POST[ $key ] ) ? absint( $_POST[ $key ] ) : 0; // phpcs:ignore -- nonce checked above.
+			return $id && wp_attachment_is_image( $id ) ? $id : 0;
+		};
 		update_option(
 			Agrani_Staff::OPTION,
 			array(
 				'allow_editors' => empty( $_POST['allow_editors'] ) ? 0 : 1,
 				'departments'   => $lines( 'departments' ),
 				'types'         => $lines( 'types' ),
-				'card_logo_id'  => $logo && wp_attachment_is_image( $logo ) ? $logo : 0,
+				'card_logo_id'   => $image( 'card_logo_id' ),
+				'share_image_id' => $image( 'share_image_id' ),
+				'language'       => 'site' === ( $_POST['language'] ?? '' ) ? 'site' : 'bn',
+				'white_label'    => empty( $_POST['white_label'] ) ? 0 : 1,
 			),
 			false
 		);
-		self::notice( 'Settings saved.', 'success' );
+		self::notice( __( 'Settings saved.', 'agrani-core' ), 'success' );
 		wp_safe_redirect( admin_url( 'admin.php?page=agrani-staff-settings' ) );
 		exit;
 	}
@@ -382,11 +398,11 @@ class Agrani_Admin {
 		$now = Agrani_Snapshot::build();
 		?>
 		<div class="wrap">
-			<h1>Site Snapshot</h1>
+			<h1><?php esc_html_e( 'Site Snapshot', 'agrani-core' ); ?></h1>
 			<?php self::show_notice(); ?>
-			<p>Reads the database and changes nothing. Download a snapshot before switching themes, then upload it afterwards to confirm no content changed.</p>
+			<p><?php esc_html_e( 'Reads the database and changes nothing. Download a snapshot before switching themes, then upload it afterwards to confirm no content changed.', 'agrani-core' ); ?></p>
 			<?php if ( is_array( $result ) ) : ?>
-				<div class="notice notice-<?php echo $result ? 'warning' : 'success'; ?> inline"><p><strong><?php echo $result ? 'These differ from the uploaded snapshot:' : 'No content differences from the uploaded snapshot.'; ?></strong></p>
+				<div class="notice notice-<?php echo $result ? 'warning' : 'success'; ?> inline"><p><strong><?php echo $result ? __( 'These differ from the uploaded snapshot:', 'agrani-core' ) : __( 'No content differences from the uploaded snapshot.', 'agrani-core' ); ?></strong></p>
 				<?php foreach ( $result as $line ) : ?>
 					<p><?php echo esc_html( $line ); ?></p>
 				<?php endforeach; ?>
@@ -395,16 +411,16 @@ class Agrani_Admin {
 			<form method="post" enctype="multipart/form-data" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
 				<input type="hidden" name="action" value="agrani_snapshot">
 				<?php wp_nonce_field( 'agrani_snapshot' ); ?>
-				<p><button class="button button-primary" name="do" value="download">Download snapshot</button></p>
-				<p><label>Earlier snapshot <input type="file" name="before" accept=".json,application/json"></label> <button class="button" name="do" value="compare">Compare</button></p>
+				<p><button class="button button-primary" name="do" value="download"><?php esc_html_e( 'Download snapshot', 'agrani-core' ); ?></button></p>
+				<p><label><?php esc_html_e( 'Earlier snapshot', 'agrani-core' ); ?> <input type="file" name="before" accept=".json,application/json"></label> <button class="button" name="do" value="compare"><?php esc_html_e( 'Compare', 'agrani-core' ); ?></button></p>
 			</form>
-			<?php foreach ( array( 'smartmag' => 'What depends on SmartMag', 'content' => 'Content' ) as $part => $title ) : ?>
+			<?php foreach ( array( 'smartmag' => __( 'What depends on SmartMag', 'agrani-core' ), 'content' => __( 'Content', 'agrani-core' ) ) as $part => $title ) : ?>
 				<h2><?php echo esc_html( $title ); ?></h2>
 				<table class="widefat striped" style="max-width:60em"><tbody>
 				<?php
 				foreach ( $now[ $part ] as $key => $value ) {
 					$text = is_array( $value ) ? implode( "\n", array_map( function ( $k, $v ) { return "$k: $v"; }, array_keys( $value ), $value ) ) : (string) $value;
-					echo '<tr><th scope="row">' . esc_html( str_replace( '_', ' ', $key ) ) . '</th><td>' . ( '' === $text ? 'None' : nl2br( esc_html( $text ) ) ) . '</td></tr>';
+					echo '<tr><th scope="row">' . esc_html( str_replace( '_', ' ', $key ) ) . '</th><td>' . ( '' === $text ? __( 'None', 'agrani-core' ) : nl2br( esc_html( $text ) ) ) . '</td></tr>';
 				}
 				?>
 				</tbody></table>
@@ -431,7 +447,7 @@ class Agrani_Admin {
 		if ( isset( $before['content'] ) && is_array( $before['content'] ) ) {
 			set_transient( 'agrani_compare_' . get_current_user_id(), Agrani_Snapshot::compare( $before['content'], $now['content'] ), 60 );
 		} else {
-			self::notice( 'Choose a snapshot file downloaded from this page.', 'error' );
+			self::notice( __( 'Choose a snapshot file downloaded from this page.', 'agrani-core' ), 'error' );
 		}
 		wp_safe_redirect( admin_url( 'admin.php?page=agrani-snapshot' ) );
 		exit;

@@ -65,21 +65,48 @@ if ( ! function_exists( 'agrani_bn_digits' ) ) {
 }
 
 if ( ! function_exists( 'agrani_bn_date' ) ) {
-	/** Bengali date for a Unix timestamp, in the site's time zone. */
+	/** Bengali date for a Unix timestamp, in the site's time zone: ২৩ ডিসেম্বর ২০২৬, দুপুর ২:১৫ */
 	function agrani_bn_date( $timestamp, $with_time = false ) {
 		$months = array( 'জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টেম্বর', 'অক্টোবর', 'নভেম্বর', 'ডিসেম্বর' );
-		$zone   = wp_timezone();
-		$date   = ( new DateTimeImmutable( '@' . (int) $timestamp ) )->setTimezone( $zone );
+		$date   = ( new DateTimeImmutable( '@' . (int) $timestamp ) )->setTimezone( wp_timezone() );
 		$out    = $date->format( 'j' ) . ' ' . $months[ (int) $date->format( 'n' ) - 1 ] . ' ' . $date->format( 'Y' );
 		if ( $with_time ) {
-			$out .= ', ' . $date->format( 'H:i' );
+			$hour = (int) $date->format( 'G' );
+			$part = $hour < 4 ? 'রাত' : ( $hour < 6 ? 'ভোর' : ( $hour < 12 ? 'সকাল' : ( $hour < 15 ? 'দুপুর' : ( $hour < 18 ? 'বিকেল' : ( $hour < 20 ? 'সন্ধ্যা' : 'রাত' ) ) ) ) );
+			$out .= ', ' . $part . ' ' . $date->format( 'g:i' );
 		}
 		return agrani_bn_digits( $out );
 	}
+}
+
+/** Date in the interface language. */
+function agrani_date( $timestamp, $with_time = false ) {
+	return Agrani_Language::is_bengali() ? agrani_bn_date( $timestamp, $with_time ) : wp_date( 'j F Y' . ( $with_time ? ', g:i a' : '' ), $timestamp );
 }
 
 /** Prints one news card for the current post in the loop. */
 function agrani_news_card( $args = array() ) {
 	$args = wp_parse_args( $args, array( 'excerpt' => true, 'image' => true, 'tag' => 'h3', 'size' => 'medium_large' ) );
 	include AGRANI_CORE_DIR . 'templates/card.php';
+}
+
+/**
+ * The site's approved logo: chosen in Agrani Core, else in the Customizer, else
+ * the one already set in SmartMag. Empty when there is none.
+ */
+function agrani_site_logo_url() {
+	foreach ( array( (int) Agrani_Staff::settings()['card_logo_id'], (int) get_theme_mod( 'custom_logo' ) ) as $id ) {
+		$url = $id ? wp_get_attachment_image_url( $id, 'full' ) : '';
+		if ( $url ) {
+			return $url;
+		}
+	}
+	$legacy = (array) get_option( 'smartmag_theme_options', array() );
+	$logo   = isset( $legacy['image_logo'] ) && is_scalar( $legacy['image_logo'] ) ? (string) $legacy['image_logo'] : '';
+	return (string) ( ctype_digit( $logo ) ? wp_get_attachment_image_url( (int) $logo, 'full' ) : esc_url_raw( $logo ) );
+}
+
+/** Prints an advertisement slot managed under Agrani Core. Nothing when it is empty. */
+function agrani_ad( $slot ) {
+	echo Agrani_Ads::html( $slot ); // phpcs:ignore -- administrator-supplied ad code.
 }

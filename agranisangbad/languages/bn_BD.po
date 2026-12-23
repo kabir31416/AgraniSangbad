@@ -1,0 +1,330 @@
+msgid ""
+msgstr "Project-Id-Version: agranisangbad\nLanguage: bn_BD\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Domain: agranisangbad\n"
+
+#: 404.php
+msgid "Page not found"
+msgstr "পাতাটি পাওয়া যায়নি"
+
+#: 404.php
+msgid "The address may be wrong, or the page may have been removed. Try searching for the story."
+msgstr "ঠিকানাটি ভুল হতে পারে, অথবা পাতাটি সরানো হয়েছে। সংবাদটি খুঁজে দেখুন।"
+
+#: 404.php
+msgid "Go to the homepage"
+msgstr "প্রচ্ছদে যান"
+
+#: comments.php
+msgid "Comments (%s)"
+msgstr "মন্তব্য (%s)"
+
+#: comments.php
+msgid "Previous"
+msgstr "পূর্ববর্তী"
+
+#: comments.php
+msgid "Next"
+msgstr "পরবর্তী"
+
+#: comments.php
+msgid "Page navigation"
+msgstr "পাতা নির্বাচন"
+
+#: comments.php
+msgid "Leave a comment"
+msgstr "মন্তব্য করুন"
+
+#: comments.php
+msgid "Reply to %s"
+msgstr "%s-এর মন্তব্যের জবাব দিন"
+
+#: comments.php
+msgid "Cancel"
+msgstr "বাতিল"
+
+#: comments.php
+msgid "Post comment"
+msgstr "মন্তব্য পাঠান"
+
+#: comments.php
+msgid "Your email will not be published. Fields marked * are required."
+msgstr "আপনার ইমেইল প্রকাশ করা হবে না। * চিহ্নিত ঘরগুলো অবশ্যই পূরণ করুন।"
+
+#: comments.php
+msgid "Comment"
+msgstr "মন্তব্য"
+
+#: comments.php
+msgid "Name"
+msgstr "নাম"
+
+#: comments.php
+msgid "Email"
+msgstr "ইমেইল"
+
+#: footer.php
+msgid "Footer links"
+msgstr "ফুটারের লিংক"
+
+#: footer.php
+msgid "© %s All rights reserved"
+msgstr "© %s সর্বস্বত্ব সংরক্ষিত"
+
+#: functions.php
+msgid "Main navigation"
+msgstr "প্রধান মেনু"
+
+#: functions.php
+msgid "Main sidebar"
+msgstr "প্রধান সাইডবার"
+
+#: functions.php
+msgid "Beside articles and archives."
+msgstr "সংবাদ ও ক্যাটাগরি পাতার পাশে।"
+
+#: functions.php
+msgid "Footer widgets"
+msgstr "ফুটার উইজেট"
+
+#: functions.php
+msgid "Link copied"
+msgstr "লিংক কপি হয়েছে"
+
+#: functions.php
+msgid "Could not copy"
+msgstr "কপি করা যায়নি"
+
+#: header.php
+msgid "Skip to content"
+msgstr "মূল অংশে যান"
+
+#: header.php
+msgid "Menu"
+msgstr "মেনু"
+
+#: header.php
+msgid "Home"
+msgstr "প্রচ্ছদ"
+
+#: inc/settings.php
+msgid "Facebook"
+msgstr "ফেসবুক"
+
+#: inc/settings.php
+msgid "X"
+msgstr "এক্স"
+
+#: inc/settings.php
+msgid "YouTube"
+msgstr "ইউটিউব"
+
+#: inc/settings.php
+msgid "Instagram"
+msgstr "ইনস্টাগ্রাম"
+
+#: inc/settings.php
+msgid "Telegram"
+msgstr "টেলিগ্রাম"
+
+#: inc/settings.php
+msgid "WhatsApp"
+msgstr "হোয়াটসঅ্যাপ"
+
+#: inc/settings.php
+msgid "AgraniSangbad settings"
+msgstr "অগ্রণী সংবাদ সেটিংস"
+
+#: inc/settings.php
+msgid "Header"
+msgstr "হেডার"
+
+#: inc/settings.php
+msgid "The logo is under Site Identity, and the menu under Menus."
+msgstr "লোগো ‘সাইটের পরিচয়’ অংশে এবং মেনু ‘মেনু’ অংশে পাবেন।"
+
+#: inc/settings.php
+msgid "Show today's date"
+msgstr "আজকের তারিখ দেখান"
+
+#: inc/settings.php
+msgid "Show social links"
+msgstr "সামাজিক মাধ্যমের লিংক দেখান"
+
+#: inc/settings.php
+msgid "Keep the menu visible while scrolling"
+msgstr "স্ক্রল করার সময় মেনু দৃশ্যমান রাখুন"
+
+#: inc/settings.php
+msgid "Homepage"
+msgstr "প্রচ্ছদ"
+
+#: inc/settings.php
+msgid "Used when the homepage shows latest posts, or a page uses the News homepage template. A homepage built in Elementor is not affected."
+msgstr "প্রচ্ছদে সর্বশেষ সংবাদ দেখালে, অথবা কোনো পাতায় ‘News homepage’ টেমপ্লেট দিলে এটি কাজ করে। এলিমেন্টরে তৈরি প্রচ্ছদে এর প্রভাব নেই।"
+
+#: inc/settings.php
+msgid "Stories in the top block"
+msgstr "ওপরের অংশে সংবাদের সংখ্যা"
+
+#: inc/settings.php
+msgid "Automatic"
+msgstr "স্বয়ংক্রিয়"
+
+#: inc/settings.php
+msgid "Category section %s"
+msgstr "ক্যাটাগরি অংশ %s"
+
+#: inc/settings.php
+msgid "News page"
+msgstr "সংবাদের পাতা"
+
+#: inc/settings.php
+msgid "Show reading time"
+msgstr "পড়ার সময় দেখান"
+
+#: inc/settings.php
+msgid "Show updated time"
+msgstr "হালনাগাদের সময় দেখান"
+
+#: inc/settings.php
+msgid "Number of related stories"
+msgstr "সংশ্লিষ্ট সংবাদের সংখ্যা"
+
+#: inc/settings.php
+msgid "Default image"
+msgstr "ডিফল্ট ছবি"
+
+#: inc/settings.php
+msgid "For news without a featured image, on cards and when shared."
+msgstr "যে সংবাদে ছবি নেই, তালিকায় ও শেয়ারে এই ছবি দেখা যাবে।"
+
+#: inc/settings.php
+msgid "Typography and colour"
+msgstr "অক্ষর ও রং"
+
+#: inc/settings.php
+msgid "Article text size"
+msgstr "সংবাদের লেখার আকার"
+
+#: inc/settings.php
+msgid "Small"
+msgstr "ছোট"
+
+#: inc/settings.php
+msgid "Medium"
+msgstr "মাঝারি"
+
+#: inc/settings.php
+msgid "Large"
+msgstr "বড়"
+
+#: inc/settings.php
+msgid "Accent colour"
+msgstr "প্রধান রং"
+
+#: inc/settings.php
+msgid "Social media"
+msgstr "সামাজিক মাধ্যম"
+
+#: inc/settings.php
+msgid "Leave empty to keep using the links saved earlier."
+msgstr "খালি রাখলে আগে সংরক্ষিত লিংকগুলোই ব্যবহার হবে।"
+
+#: inc/settings.php
+msgid "Footer"
+msgstr "ফুটার"
+
+#: inc/settings.php
+msgid "Editor, address and contact"
+msgstr "সম্পাদক, ঠিকানা ও যোগাযোগ"
+
+#: inc/share.php
+msgid "Share on Facebook"
+msgstr "ফেসবুকে শেয়ার করুন"
+
+#: inc/share.php
+msgid "Share on WhatsApp"
+msgstr "হোয়াটসঅ্যাপে শেয়ার করুন"
+
+#: inc/share.php
+msgid "Share on Telegram"
+msgstr "টেলিগ্রামে শেয়ার করুন"
+
+#: inc/share.php
+msgid "Share on X"
+msgstr "এক্সে শেয়ার করুন"
+
+#: inc/share.php
+msgid "Share on LinkedIn"
+msgstr "লিংকডইনে শেয়ার করুন"
+
+#: inc/share.php
+msgid "Share this story"
+msgstr "শেয়ার করুন"
+
+#: inc/share.php
+msgid "Copy link"
+msgstr "লিংক কপি করুন"
+
+#: inc/template-tags.php
+msgid "Breadcrumb"
+msgstr "অবস্থান"
+
+#: inc/template-tags.php
+msgid "Your comment is awaiting approval."
+msgstr "আপনার মন্তব্য অনুমোদনের অপেক্ষায় আছে।"
+
+#: inc/template-tags.php
+msgid "Reply"
+msgstr "জবাব দিন"
+
+#: index.php
+msgid "Latest"
+msgstr "সর্বশেষ"
+
+#: parts/author-box.php
+msgid "About the author"
+msgstr "প্রতিবেদক পরিচিতি"
+
+#: parts/home.php
+msgid "No news found."
+msgstr "কোনো সংবাদ পাওয়া যায়নি।"
+
+#: parts/home.php
+msgid "See all"
+msgstr "সব দেখুন"
+
+#: search.php
+msgid "Search"
+msgstr "খুঁজুন"
+
+#: searchform.php
+msgid "Search news"
+msgstr "সংবাদ খুঁজুন"
+
+#: sidebar.php
+msgid "Popular"
+msgstr "জনপ্রিয়"
+
+#: sidebar.php
+msgid "More news"
+msgstr "আরও সংবাদ"
+
+#: single.php
+msgid "Published"
+msgstr "প্রকাশিত"
+
+#: single.php
+msgid "Updated"
+msgstr "হালনাগাদ"
+
+#: single.php
+msgid "%s minute read"
+msgstr "পড়তে %s মিনিট"
+
+#: single.php
+msgid "Page"
+msgstr "পাতা"
+
+#: single.php
+msgid "Related news"
+msgstr "সংশ্লিষ্ট সংবাদ"

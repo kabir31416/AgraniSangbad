@@ -1,6 +1,6 @@
 # Staff management
 
-**Agrani Core → Staff Management.** Profiles belong to existing WordPress accounts; there is no second user database.
+**Agrani Core → All Staff (সকল স্টাফ).** Profiles belong to existing WordPress accounts; there is no second user database.
 
 ## Adding someone
 
@@ -9,6 +9,8 @@
 3. Set Profile status to **Approved** and Visibility to **Public**, then save. The profile page and QR code are ready.
 
 **Public designation** is free text and separate from the WordPress role. The role is never shown publicly.
+
+Screens appear in Bengali unless the user has chosen another language in their WordPress profile.
 
 ## Status and visibility
 
