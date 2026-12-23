@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Agrani Core
- * Description: Staff profiles, QR codes, sharing images, advertisements, Bengali interface and dashboard branding for Agrani Sangbad. Works with any theme.
- * Version: 2.0.0
+ * Description: Bengali interface, SolaimanLipi, news page improvements, sharing images, staff profiles and QR codes for Agrani Sangbad. Works on top of SmartMag without editing it.
+ * Version: 3.0.0
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: Agrani Sangbad
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'AGRANI_CORE_VERSION', '2.0.0' );
+define( 'AGRANI_CORE_VERSION', '3.0.0' );
 define( 'AGRANI_CORE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'AGRANI_CORE_URL', plugin_dir_url( __FILE__ ) );
 
@@ -29,8 +29,7 @@ require_once AGRANI_CORE_DIR . 'includes/class-profile.php';
 require_once AGRANI_CORE_DIR . 'includes/class-qr.php';
 require_once AGRANI_CORE_DIR . 'includes/class-share-image.php';
 require_once AGRANI_CORE_DIR . 'includes/class-meta.php';
-require_once AGRANI_CORE_DIR . 'includes/class-ads.php';
-require_once AGRANI_CORE_DIR . 'includes/class-brand.php';
+require_once AGRANI_CORE_DIR . 'includes/class-smartmag.php';
 require_once AGRANI_CORE_DIR . 'includes/class-snapshot.php';
 require_once AGRANI_CORE_DIR . 'includes/class-legacy.php';
 
@@ -39,15 +38,12 @@ Agrani_Access::init();
 Agrani_Profile::init();
 Agrani_Share_Image::init();
 Agrani_Meta::init();
-Agrani_Ads::init();
-Agrani_Brand::init();
+Agrani_SmartMag::init();
 Agrani_Legacy::init();
 
 if ( is_admin() ) {
 	require_once AGRANI_CORE_DIR . 'includes/class-admin.php';
 	Agrani_Admin::init();
-	require_once AGRANI_CORE_DIR . 'includes/class-dashboard.php';
-	Agrani_Dashboard::init();
 }
 
 if ( defined( 'WP_CLI' ) && WP_CLI ) {

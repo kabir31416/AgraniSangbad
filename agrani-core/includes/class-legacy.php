@@ -18,10 +18,19 @@ class Agrani_Legacy {
 
 	public static function init() {
 		add_action( 'init', array( __CLASS__, 'shortcodes' ), 99 );
+		// Nothing to stand in for while SmartMag itself is the theme.
+		if ( 'smart-mag' === get_template() ) {
+			return;
+		}
 		add_action( 'elementor/widgets/register', array( __CLASS__, 'elementor_widgets' ), 99 );
 		add_action( 'elementor/elements/categories_registered', array( __CLASS__, 'elementor_category' ) );
 		add_action( 'wp_enqueue_scripts', array( __CLASS__, 'elementor_assets' ), 20 );
 		add_filter( 'agrani_theme_footer', array( __CLASS__, 'elementor_footer' ) );
+	}
+
+	/** SmartMag Core can be active yet not started, when another theme is in use. */
+	private static function smartmag_running() {
+		return class_exists( 'SmartMag_Core', false ) && ! empty( SmartMag_Core::instance()->did_init );
 	}
 
 	public static function shortcodes() {
@@ -57,7 +66,7 @@ class Agrani_Legacy {
 	public static function elementor_footer( $html ) {
 		$options = (array) get_option( 'smartmag_theme_options', array() );
 		$id      = isset( $options['footer_custom'] ) ? absint( $options['footer_custom'] ) : 0;
-		if ( ! $id || 'publish' !== get_post_status( $id ) || ! did_action( 'elementor/loaded' ) || class_exists( 'SmartMag_Core' ) ) {
+		if ( ! $id || 'publish' !== get_post_status( $id ) || ! did_action( 'elementor/loaded' ) || self::smartmag_running() ) {
 			return $html;
 		}
 		return (string) \Elementor\Plugin::$instance->frontend->get_builder_content_for_display( $id, true );
@@ -71,7 +80,7 @@ class Agrani_Legacy {
 		require_once AGRANI_CORE_DIR . 'includes/elementor-widgets.php';
 		$manager->register( new Agrani_Widget_News() );
 
-		if ( class_exists( 'SmartMag_Core' ) ) {
+		if ( self::smartmag_running() ) {
 			return;
 		}
 		foreach ( Agrani_Widget_SmartMag::classes() as $class ) {

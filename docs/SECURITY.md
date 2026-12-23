@@ -1,8 +1,8 @@
 # Security
 
-## Before the theme switch
+## Hotfix plugin
 
-Changing the theme later does not protect the current site. Install `agrani-hotfix` first and keep it until SmartMag and its plugins are removed. It stores nothing and can be deactivated at any time.
+Install `agrani-hotfix` and keep it active alongside SmartMag. It stores nothing and can be deactivated at any time.
 
 Findings about the live site are reported to the owner privately, not in this repository.
 

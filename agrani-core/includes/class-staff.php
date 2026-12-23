@@ -68,7 +68,7 @@ class Agrani_Staff {
 				'types'         => array( 'প্রশাসক', 'সম্পাদক', 'লেখক', 'প্রতিবেদক', 'স্টাফ' ),
 				'card_logo_id'   => 0,
 				'language'       => 'bn',
-				'white_label'    => 1,
+				'news_page'      => 1,
 				'share_image_id' => 0,
 			)
 		);

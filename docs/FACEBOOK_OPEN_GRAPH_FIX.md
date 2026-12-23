@@ -22,10 +22,10 @@ A web address may contain only ASCII; other letters must be percent-encoded. Bro
 - Image addresses are always encoded.
 - A separate 1200×630 JPEG with a plain name is made in `uploads/agrani-share/` when the original has a non-English name, is not JPEG or PNG, is too small, is an unsuitable shape or exceeds 5 MB. Landscape pictures are cropped slightly; portrait or small ones are placed whole on a blurred background. **The original is never modified.**
 - It is created on publishing, or at the first visit for older articles. If it cannot be created, the encoded original is used.
-- Articles without a picture use the default share image from Agrani Core settings, or the theme's default image.
+- Articles without a picture use the default share image from Agrani Core settings.
 - Rank Math or Yoast stays in charge of the tags. The plugin corrects their image values and adds only tags that are missing, so there is one of each. The language tag becomes `bn_IN`, the Bengali code in Facebook's list.
 
-This works with SmartMag too, so it does not have to wait for the theme.
+This works with SmartMag as it is.
 
 ## Sandbox results
 

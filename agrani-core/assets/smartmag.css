@@ -1,0 +1,212 @@
+/*
+ * Loaded after SmartMag's own styles. Part 1 changes type only: no colour, size of
+ * component, or arrangement. Part 2 applies to news pages only (.agrani-news-page).
+ */
+
+@font-face {
+	font-family: SolaimanLipi;
+	src: url(fonts/solaimanlipi-regular.woff2) format("woff2");
+	font-weight: 400;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: SolaimanLipi;
+	src: url(fonts/solaimanlipi-bold.woff2) format("woff2");
+	font-weight: 500 900;
+	font-display: swap;
+}
+
+/* ---------- 1. Bengali type across the site ---------- */
+
+:root,
+body[class*="elementor-kit-"] {
+	--agrani-font: SolaimanLipi, "Noto Sans Bengali", "Bangla Sangam MN", Vrinda, sans-serif;
+	--body-font: var(--agrani-font);
+	--ui-font: var(--agrani-font);
+	--text-font: var(--agrani-font);
+	--title-font: var(--agrani-font);
+	--h-font: var(--agrani-font);
+	--text-h-font: var(--agrani-font);
+	--blockquote-font: var(--agrani-font);
+	--num-font: var(--agrani-font);
+	--nav-ls: normal;
+	--nav-drop-ls: normal;
+}
+
+/*
+ * Fonts chosen one by one in the Customizer and in Elementor are written with
+ * selectors that only !important can follow. Letter spacing pulls Bengali
+ * conjuncts and vowel signs apart. Icons, code and the admin bar are left out.
+ */
+body,
+body :not(i, svg, svg *, code, pre, kbd, samp, .tsi, .fa, .fab, .fas, .far, .mfp-close, [class*="icon-"], [class^="eicon"], .dashicons, #wpadminbar, #wpadminbar *) {
+	font-family: var(--agrani-font) !important;
+	letter-spacing: normal !important;
+	word-spacing: normal;
+}
+
+/* Room for vowel signs above and below the line; long words wrap inside their box. */
+.post-title,
+.elementor-heading-title,
+.post-content :is(h1, h2, h3, h4, h5, h6) {
+	line-height: 1.42;
+	overflow-wrap: break-word;
+}
+
+.post-content,
+.comment-content {
+	line-height: 1.8;
+	overflow-wrap: break-word;
+}
+
+/* ---------- 2. News page ---------- */
+
+.agrani-news-page {
+	--single-content-size: 19px;
+	--post-content-lh: 1.85;
+	--post-content-gaps: 1.25em;
+}
+
+.agrani-news-page .s-head-modern {
+	--title-size: 36px;
+	margin-bottom: 24px;
+}
+
+.agrani-news-page .s-head-modern .post-title {
+	margin: 12px 0 14px;
+	line-height: 1.38;
+	text-wrap: pretty;
+}
+
+.agrani-news-page .s-head-modern .sub-title {
+	margin: 0 0 16px;
+	font-size: 19px;
+	line-height: 1.6;
+	color: var(--c-contrast-650);
+}
+
+.agrani-news-page .the-post-header .post-meta .meta-item,
+.agrani-news-page .the-post-header .post-meta .meta-item a {
+	font-size: 15px;
+	text-transform: none;
+}
+
+.agrani-news-page .the-post-header .post-meta .meta-below {
+	padding: 12px 0;
+	border-top: 1px solid var(--c-separator2);
+	border-bottom: 1px solid var(--c-separator2);
+	color: var(--c-contrast-600);
+	line-height: 1.7;
+}
+
+.agrani-news-page .the-post-header .post-author > a {
+	font-weight: 700;
+	color: var(--c-contrast-900);
+}
+
+.agrani-news-page .single-featured {
+	margin-bottom: 26px;
+}
+
+/* The caption reads as a line under the picture, not as text over it. */
+.agrani-news-page .single-featured .featured .wp-caption-text {
+	padding: 9px 0 10px;
+	border-bottom: 1px solid var(--c-separator2);
+	font-size: 15px;
+	line-height: 1.55;
+	font-style: normal;
+	text-align: left;
+	color: var(--c-contrast-600);
+}
+
+.agrani-news-page .post-content > p:first-of-type {
+	font-size: 1.05em;
+	color: var(--c-contrast-900);
+}
+
+.agrani-news-page .post-content :is(h2, h3, h4) {
+	margin-top: 1.4em;
+	margin-bottom: 0.6em;
+}
+
+.agrani-news-page .post-content blockquote {
+	padding: 4px 0 4px 20px;
+	border-left: 4px solid var(--c-main);
+	font-size: 1.08em;
+	line-height: 1.7;
+	text-align: left;
+}
+
+.agrani-news-page .post-content .wp-caption-text,
+.agrani-news-page .post-content figcaption {
+	font-size: 15px;
+	line-height: 1.55;
+}
+
+.agrani-news-page .post-content .gallery {
+	max-width: 100%;
+	margin-inline: 0;
+}
+
+.agrani-news-page .post-share-bot .info {
+	white-space: nowrap;
+	font-size: 16px;
+}
+
+.agrani-news-page .the-post-tags {
+	padding-top: 18px;
+	border-top: 1px solid var(--c-separator2);
+}
+
+.agrani-news-page .the-post-tags a {
+	padding: 5px 13px;
+	font-size: 15px;
+	line-height: 1.6;
+	color: var(--c-contrast-800);
+	text-transform: none;
+}
+
+.agrani-news-page .author-info [rel="author"] {
+	font-size: 18px;
+}
+
+.agrani-news-page .author-info .bio {
+	font-size: 16px;
+	line-height: 1.7;
+}
+
+.agrani-news-page .related-posts .post-title,
+.agrani-news-page .agrani-latest .post-title {
+	font-size: 17px;
+	line-height: 1.5;
+}
+
+.agrani-news-page .agrani-latest .post-meta .meta-item,
+.agrani-news-page .related-posts .post-meta .meta-item {
+	font-size: 14px;
+}
+
+.agrani-latest {
+	margin-bottom: 42px;
+}
+
+@media (max-width: 767px) {
+	.agrani-news-page {
+		--single-content-size: 19px;
+	}
+
+	.agrani-news-page .s-head-modern {
+		--title-size: 33px;
+	}
+
+	.agrani-news-page .single-featured .featured .wp-caption-text {
+		padding-inline: 0;
+	}
+}
+
+@media print {
+	.agrani-news-page :is(.smart-head, .main-sidebar, .post-share, .related-posts, .navigate-posts, .comments, .main-footer) {
+		display: none;
+	}
+}

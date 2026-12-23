@@ -106,7 +106,3 @@ function agrani_site_logo_url() {
 	return (string) ( ctype_digit( $logo ) ? wp_get_attachment_image_url( (int) $logo, 'full' ) : esc_url_raw( $logo ) );
 }
 
-/** Prints an advertisement slot managed under Agrani Core. Nothing when it is empty. */
-function agrani_ad( $slot ) {
-	echo Agrani_Ads::html( $slot ); // phpcs:ignore -- administrator-supplied ad code.
-}

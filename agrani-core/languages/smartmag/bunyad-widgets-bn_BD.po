@@ -1,0 +1,9 @@
+# Bengali texts for the "bunyad-widgets" text domain.
+msgid ""
+msgstr ""
+"Language: bn_BD\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Recent Posts"
+msgstr "সাম্প্রতিক সংবাদ"
