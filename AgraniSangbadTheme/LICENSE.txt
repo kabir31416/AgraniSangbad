@@ -1,0 +1,12 @@
+This theme or plugin is comprised of three parts.
+
+(1) the PHP code and integrated HTML are licensed under the General Public
+License (GPL). You may copy, modify, and deploy the GPL-licensed PHP code, but you must comply with the GPL when doing so. You cannot represent the original author's code as your own code or redistribute it under incompatible restrictions. Trademark rights also remain separate from the GPL.
+
+(2) Some independent recommended libraries and plugins, especially that use an API, may not be GPL PHP and HTML code.
+
+
+(3) All other parts, but not limited to the CSS code, images, APIs, datasets, and design are proprietary and licensed according to the terms of your purchased license.
+
+
+Read more about licensing here: https://theme-sphere.com/terms-of-service/#license
