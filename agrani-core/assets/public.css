@@ -37,7 +37,7 @@
 .agrani-news a{color:inherit;text-decoration:none}
 .agrani-news__items{display:grid;grid-template-columns:repeat(var(--agrani-columns,3),minmax(0,1fr));gap:28px 24px}
 .agrani-card__image{display:block;aspect-ratio:16/10;overflow:hidden;background:var(--a-line);margin-bottom:10px;border-radius:3px}
-.agrani-card__image img{display:block;width:100%;height:100%;object-fit:cover}
+.agrani-news .agrani-card__image img{object-position:50% 25%;display:block;width:100%;height:100%;object-fit:cover}
 .agrani-news .agrani-card__category{color:var(--a-accent);font-size:.875rem;font-weight:600}
 .agrani-card__title{margin:2px 0 0;font-size:1.15rem;line-height:1.5;overflow-wrap:anywhere}
 .agrani-card__title a:hover{text-decoration:underline;text-underline-offset:4px}

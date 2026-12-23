@@ -1,0 +1,13 @@
+body.login{background:#f4f5f6;color:#17232b;font-family:SolaimanLipi,"Noto Sans Bengali",sans-serif;font-size:16px}
+.login #login{width:min(360px,calc(100% - 32px));padding-top:7vh}
+.login h1 a{width:100%;height:84px;margin-bottom:12px;background-position:center;background-size:contain}
+.agrani-login-intro{margin:0 0 16px;font-size:18px;line-height:1.6;text-align:center}
+.login form{padding:24px;border:1px solid #d9dfe1;border-top:4px solid #c8141c;border-radius:4px;box-shadow:none}
+.login label{font-size:16px;line-height:1.6}
+.login form .input,.login input[type=text],.login input[type=password]{min-height:46px;font-size:18px}
+.login .button.wp-hide-pw{height:46px}
+.login .button-primary{min-height:44px;padding-inline:22px;border-color:#c8141c;background:#c8141c;color:#fff;font-family:inherit;font-size:16px}
+.login .button-primary:hover,.login .button-primary:focus{border-color:#9f0f16;background:#9f0f16}
+.login input:focus{border-color:#c8141c;box-shadow:0 0 0 1px #c8141c}
+.login #nav a,.login #backtoblog a{color:#3d4b53;font-size:15px}
+.login #nav a:hover,.login #backtoblog a:hover{color:#c8141c}

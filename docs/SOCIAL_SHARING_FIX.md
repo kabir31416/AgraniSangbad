@@ -22,8 +22,8 @@ Also found in SmartMag's source: its Telegram link passes the headline as `title
 
 ## Fix in the new theme
 
-Icons are inline SVG, so no font rule can affect them. Buttons: Facebook, WhatsApp, Telegram, X, LinkedIn, Email and Copy Link, each with an accessible label and tooltip. Links use the canonical URL and an encoded headline. Copy Link shows a confirmation and has a fallback for browsers that refuse clipboard access.
+Icons are inline SVG, so no font rule can affect them. Buttons: Facebook, WhatsApp, Telegram, X, LinkedIn and Copy Link, each with an accessible label and tooltip. Links use the canonical URL and an encoded headline. Copy Link shows a confirmation and has a fallback for browsers that refuse clipboard access.
 
 ## Share metadata
 
-Rank Math already prints title, description, image, canonical URL and article data on the live site. `agrani-core` reads the finished page head and adds only what is missing, so nothing is duplicated.
+Rank Math already prints title, description, image, canonical URL and article data on the live site. `agrani-core` reads the finished page head and adds only what is missing, so nothing is duplicated. Image problems on Facebook are covered in `FACEBOOK_OPEN_GRAPH_FIX.md`.

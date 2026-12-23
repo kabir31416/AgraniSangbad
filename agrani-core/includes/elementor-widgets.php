@@ -32,28 +32,28 @@ class Agrani_Widget_News extends Widget_Base {
 	}
 
 	protected function register_controls() {
-		$categories = array( '' => 'All categories' );
+		$categories = array( '' => __( 'All categories', 'agrani-core' ) );
 		if ( is_admin() ) {
 			foreach ( get_categories( array( 'hide_empty' => false ) ) as $category ) {
 				$categories[ $category->term_id ] = $category->name;
 			}
 		}
-		$this->start_controls_section( 'news', array( 'label' => 'News' ) );
-		$this->add_control( 'heading', array( 'label' => 'Heading', 'type' => Controls_Manager::TEXT ) );
-		$this->add_control( 'cat', array( 'label' => 'Category', 'type' => Controls_Manager::SELECT, 'options' => $categories, 'default' => '' ) );
+		$this->start_controls_section( 'news', array( 'label' => __( 'News', 'agrani-core' ) ) );
+		$this->add_control( 'heading', array( 'label' => __( 'Heading', 'agrani-core' ), 'type' => Controls_Manager::TEXT ) );
+		$this->add_control( 'cat', array( 'label' => __( 'Category', 'agrani-core' ), 'type' => Controls_Manager::SELECT, 'options' => $categories, 'default' => '' ) );
 		$this->add_control(
 			'layout',
 			array(
-				'label'   => 'Layout',
+				'label'   => __( 'Layout', 'agrani-core' ),
 				'type'    => Controls_Manager::SELECT,
 				'default' => 'grid',
-				'options' => array( 'lead' => 'Lead story with side stories', 'grid' => 'Grid', 'list' => 'List with small images' ),
+				'options' => array( 'lead' => __( 'Lead story with side stories', 'agrani-core' ), 'grid' => __( 'Grid', 'agrani-core' ), 'list' => __( 'List with small images', 'agrani-core' ) ),
 			)
 		);
-		$this->add_control( 'columns', array( 'label' => 'Columns (grid)', 'type' => Controls_Manager::NUMBER, 'min' => 1, 'max' => 5, 'default' => 3 ) );
-		$this->add_control( 'posts', array( 'label' => 'Number of stories', 'type' => Controls_Manager::NUMBER, 'min' => 1, 'max' => 24, 'default' => 6 ) );
-		$this->add_control( 'offset', array( 'label' => 'Skip first', 'type' => Controls_Manager::NUMBER, 'min' => 0, 'default' => 0 ) );
-		$this->add_control( 'excerpts', array( 'label' => 'Show excerpts', 'type' => Controls_Manager::SWITCHER, 'return_value' => '1', 'default' => '' ) );
+		$this->add_control( 'columns', array( 'label' => __( 'Columns (grid)', 'agrani-core' ), 'type' => Controls_Manager::NUMBER, 'min' => 1, 'max' => 5, 'default' => 3 ) );
+		$this->add_control( 'posts', array( 'label' => __( 'Number of stories', 'agrani-core' ), 'type' => Controls_Manager::NUMBER, 'min' => 1, 'max' => 24, 'default' => 6 ) );
+		$this->add_control( 'offset', array( 'label' => __( 'Skip first', 'agrani-core' ), 'type' => Controls_Manager::NUMBER, 'min' => 0, 'default' => 0 ) );
+		$this->add_control( 'excerpts', array( 'label' => __( 'Show excerpts', 'agrani-core' ), 'type' => Controls_Manager::SWITCHER, 'return_value' => '1', 'default' => '' ) );
 		$this->end_controls_section();
 	}
 
@@ -191,7 +191,7 @@ abstract class Agrani_Widget_SmartMag extends Widget_Base {
 	}
 
 	public function get_title() {
-		return 'Imported block (' . static::SLUG . ')';
+		return __( 'Imported block', 'agrani-core' ) . ' (' . static::SLUG . ')';
 	}
 
 	public function get_icon() {
@@ -207,11 +207,11 @@ abstract class Agrani_Widget_SmartMag extends Widget_Base {
 	}
 
 	protected function register_controls() {
-		$this->start_controls_section( 'imported', array( 'label' => 'Imported block' ) );
-		$this->add_control( 'heading', array( 'label' => 'Heading', 'type' => Controls_Manager::TEXT ) );
-		$this->add_control( 'posts', array( 'label' => 'Number of stories', 'type' => Controls_Manager::NUMBER ) );
-		$this->add_control( 'columns', array( 'label' => 'Columns', 'type' => Controls_Manager::NUMBER ) );
-		$this->add_control( 'code', array( 'label' => 'Ad / HTML code', 'type' => Controls_Manager::TEXTAREA ) );
+		$this->start_controls_section( 'imported', array( 'label' => __( 'Imported block', 'agrani-core' ) ) );
+		$this->add_control( 'heading', array( 'label' => __( 'Heading', 'agrani-core' ), 'type' => Controls_Manager::TEXT ) );
+		$this->add_control( 'posts', array( 'label' => __( 'Number of stories', 'agrani-core' ), 'type' => Controls_Manager::NUMBER ) );
+		$this->add_control( 'columns', array( 'label' => __( 'Columns', 'agrani-core' ), 'type' => Controls_Manager::NUMBER ) );
+		$this->add_control( 'code', array( 'label' => __( 'Ad / HTML code', 'agrani-core' ), 'type' => Controls_Manager::TEXTAREA ) );
 		foreach ( self::KEYS as $key ) {
 			$this->add_control( $key, array( 'type' => Controls_Manager::HIDDEN ) );
 		}

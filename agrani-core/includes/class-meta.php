@@ -15,6 +15,8 @@ class Agrani_Meta {
 	public static function init() {
 		add_action( 'wp_head', array( __CLASS__, 'start' ), PHP_INT_MIN );
 		add_action( 'wp_head', array( __CLASS__, 'finish' ), PHP_INT_MAX );
+		add_filter( 'rank_math/opengraph/facebook/og_locale', array( __CLASS__, 'seo_locale' ) );
+		add_filter( 'wpseo_og_locale', array( __CLASS__, 'seo_locale' ) );
 	}
 
 	private static function applies() {
@@ -39,7 +41,18 @@ class Agrani_Meta {
 		}
 		$head        = (string) ob_get_clean();
 		self::$level = 0;
-		echo $head . self::missing_tags( $head ); // phpcs:ignore -- escaped in missing_tags().
+		echo self::safe_image_urls( $head ) . self::missing_tags( $head ); // phpcs:ignore -- escaped in missing_tags().
+	}
+
+	/** Any SEO plugin: image addresses with raw Bengali letters are unreadable to some crawlers. */
+	private static function safe_image_urls( $head ) {
+		return (string) preg_replace_callback(
+			'/(<meta[^>]+(?:property|name)=["\'](?:og:image(?::secure_url|:url)?|twitter:image)["\'][^>]+content=["\'])([^"\']+)/i',
+			function ( $m ) {
+				return $m[1] . Agrani_Share_Image::encode( $m[2] );
+			},
+			$head
+		);
 	}
 
 	private static function has( $head, $attribute, $name ) {
@@ -75,12 +88,23 @@ class Agrani_Meta {
 		return $out;
 	}
 
+	/** Facebook knows Bengali as bn_IN and rejects bn_BD. */
+	private static function og_locale() {
+		return 0 === strpos( get_locale(), 'bn' ) ? 'bn_IN' : get_locale();
+	}
+
+	/** SEO plugins fall back to en_US because Facebook's list has no bn_BD. */
+	public static function seo_locale( $locale ) {
+		return 0 === strpos( get_locale(), 'bn' ) ? 'bn_IN' : $locale;
+	}
+
 	private static function article_data() {
 		$post        = get_queried_object();
 		$url         = wp_get_canonical_url( $post ) ?: get_permalink( $post );
 		$title       = wp_strip_all_tags( get_the_title( $post ) );
 		$description = post_password_required( $post ) ? '' : wp_trim_words( wp_strip_all_tags( strip_shortcodes( $post->post_excerpt ?: $post->post_content ) ), 32, '…' );
-		$image       = wp_get_attachment_image_src( get_post_thumbnail_id( $post ), 'full' );
+		$image       = Agrani_Share_Image::for_post( $post->ID );
+		$category    = get_the_category( $post->ID );
 		$byline      = agrani_staff_byline( $post->post_author );
 		$author      = array_filter( array( '@type' => 'Person', 'name' => $byline['name'], 'url' => $byline['url'], 'jobTitle' => $byline['designation'] ) );
 
@@ -88,16 +112,22 @@ class Agrani_Meta {
 			'url'         => $url,
 			'description' => $description,
 			'og'          => array(
+				'og:locale'              => self::og_locale(),
 				'og:type'                => 'article',
 				'og:site_name'           => get_bloginfo( 'name' ),
 				'og:title'               => $title,
 				'og:description'         => $description,
 				'og:url'                 => $url,
-				'og:image'               => $image ? $image[0] : '',
-				'og:image:width'         => $image ? $image[1] : '',
-				'og:image:height'        => $image ? $image[2] : '',
+				'og:image'               => $image ? $image['url'] : '',
+				'og:image:secure_url'    => $image && 0 === strpos( $image['url'], 'https://' ) ? $image['url'] : '',
+				'og:image:width'         => $image ? $image['width'] : '',
+				'og:image:height'        => $image ? $image['height'] : '',
+				'og:image:type'          => $image ? $image['type'] : '',
+				'og:image:alt'           => $image ? $title : '',
 				'article:published_time' => get_the_date( DATE_W3C, $post ),
 				'article:modified_time'  => get_the_modified_date( DATE_W3C, $post ),
+				'article:author'         => $byline['url'],
+				'article:section'        => $category ? $category[0]->name : '',
 			),
 			'schema'      => array_filter(
 				array(
@@ -108,7 +138,7 @@ class Agrani_Meta {
 					'mainEntityOfPage' => $url,
 					'datePublished'    => get_the_date( DATE_W3C, $post ),
 					'dateModified'     => get_the_modified_date( DATE_W3C, $post ),
-					'image'            => $image ? array( $image[0] ) : null,
+					'image'            => $image ? array( $image['url'] ) : null,
 					'author'           => $author,
 					'publisher'        => array( '@type' => 'Organization', 'name' => get_bloginfo( 'name' ), 'url' => home_url( '/' ) ),
 				)
@@ -122,7 +152,7 @@ class Agrani_Meta {
 		$name   = Agrani_Staff::name( $id );
 		$job    = Agrani_Staff::get( $id, 'designation' );
 		$bio    = Agrani_Staff::get( $id, 'short_bio' );
-		$photo  = Agrani_Staff::get( $id, 'photo_id' ) ? agrani_staff_photo_url( $id, 'large' ) : '';
+		$photo  = Agrani_Staff::get( $id, 'photo_id' ) ? Agrani_Share_Image::encode( agrani_staff_photo_url( $id, 'large' ) ) : '';
 		$social = array();
 		foreach ( array( 'facebook', 'linkedin', 'twitter', 'instagram', 'website' ) as $key ) {
 			$social[] = Agrani_Staff::get( $id, $key );
@@ -131,6 +161,7 @@ class Agrani_Meta {
 			'url'         => $url,
 			'description' => $bio,
 			'og'          => array(
+				'og:locale'      => self::og_locale(),
 				'og:type'        => 'profile',
 				'og:site_name'   => get_bloginfo( 'name' ),
 				'og:title'       => $job ? "$name – $job" : $name,

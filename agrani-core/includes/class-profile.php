@@ -112,6 +112,7 @@ class Agrani_Profile {
 		if ( self::is_profile_page() ) {
 			wp_enqueue_style( 'agrani-core' );
 			wp_enqueue_script( 'agrani-staff-card' );
+			wp_localize_script( 'agrani-staff-card', 'agraniStaff', Agrani_QR::messages() );
 		}
 	}
 

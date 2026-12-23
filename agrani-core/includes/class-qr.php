@@ -40,15 +40,12 @@ class Agrani_QR {
 		}
 	}
 
-	private static function logo_url() {
-		$ids = array( (int) Agrani_Staff::settings()['card_logo_id'], (int) get_theme_mod( 'custom_logo' ) );
-		foreach ( array_filter( $ids ) as $id ) {
-			$url = wp_get_attachment_image_url( $id, 'full' );
-			if ( $url ) {
-				return $url;
-			}
-		}
-		return '';
+	/** Text used by staff-card.js. */
+	public static function messages() {
+		return array(
+			'copied' => __( 'Link copied', 'agrani-core' ),
+			'failed' => __( 'That did not work. Please try again.', 'agrani-core' ),
+		);
 	}
 
 	/** QR code with download, print and copy buttons. Empty for non-public profiles. */
@@ -63,18 +60,18 @@ class Agrani_QR {
 			'designation' => Agrani_Staff::get( $user_id, 'designation' ),
 			'site'        => get_bloginfo( 'name' ),
 			'host'        => (string) wp_parse_url( home_url(), PHP_URL_HOST ),
-			'logo'        => self::logo_url(),
+			'logo'        => agrani_site_logo_url(),
 			'url'         => $url,
 			'file'        => 'qr-' . ( preg_match( '/^[a-z0-9-]+$/', Agrani_Staff::slug( $user_id ) ) ? Agrani_Staff::slug( $user_id ) : (int) $user_id ),
 		);
 		ob_start();
 		?>
 		<div class="agrani-qr" data-agrani-qr="<?php echo esc_attr( wp_json_encode( $data ) ); ?>">
-			<div class="agrani-qr__code" role="img" aria-label="<?php echo esc_attr( $data['name'] . ' – প্রোফাইলের কিউআর কোড' ); ?>"><?php echo $svg; // phpcs:ignore -- generated above, contains no user markup. ?></div>
+			<div class="agrani-qr__code" role="img" aria-label="<?php echo esc_attr( $data['name'] . ' – ' . __( 'QR code', 'agrani-core' ) ); ?>"><?php echo $svg; // phpcs:ignore -- generated above, contains no user markup. ?></div>
 			<div class="agrani-qr__actions">
-				<button type="button" data-qr="download">কিউআর কার্ড ডাউনলোড</button>
-				<button type="button" data-qr="print">প্রিন্ট</button>
-				<button type="button" data-qr="copy">লিংক কপি</button>
+				<button type="button" data-qr="download"><?php esc_html_e( 'Download QR card', 'agrani-core' ); ?></button>
+				<button type="button" data-qr="print"><?php esc_html_e( 'Print', 'agrani-core' ); ?></button>
+				<button type="button" data-qr="copy"><?php esc_html_e( 'Copy link', 'agrani-core' ); ?></button>
 			</div>
 			<p class="agrani-qr__status" role="status" aria-live="polite"></p>
 		</div>

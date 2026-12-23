@@ -112,7 +112,7 @@
 			try {
 				if (action === 'copy') {
 					await copy(data.url);
-					status.textContent = 'লিংক কপি হয়েছে';
+					status.textContent = window.agraniStaff.copied;
 					return;
 				}
 				var png = await drawCard(panel, data);
@@ -124,7 +124,7 @@
 				link.click();
 				link.remove();
 			} catch (e) {
-				status.textContent = 'কাজটি করা যায়নি। আবার চেষ্টা করুন।';
+				status.textContent = window.agraniStaff.failed;
 			}
 		});
 	});

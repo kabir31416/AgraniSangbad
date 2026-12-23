@@ -16,6 +16,6 @@ $agrani_tag  = in_array( $args['tag'], array( 'h2', 'h3', 'h4' ), true ) ? $args
 		<?php if ( $args['excerpt'] ) : ?>
 			<p class="agrani-card__excerpt"><?php echo esc_html( wp_trim_words( get_the_excerpt(), 24, '…' ) ); ?></p>
 		<?php endif; ?>
-		<time class="agrani-card__date" datetime="<?php echo esc_attr( get_the_date( DATE_W3C ) ); ?>"><?php echo esc_html( agrani_bn_date( get_post_timestamp() ) ); ?></time>
+		<time class="agrani-card__date" datetime="<?php echo esc_attr( get_the_date( DATE_W3C ) ); ?>"><?php echo esc_html( agrani_date( get_post_timestamp() ) ); ?></time>
 	</div>
 </article>

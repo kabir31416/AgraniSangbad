@@ -1,0 +1,882 @@
+msgid ""
+msgstr "Project-Id-Version: agrani-core\nLanguage: bn_BD\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nX-Domain: agrani-core\n"
+
+#: includes/class-admin.php
+msgid "Staff Management"
+msgstr "লেখক ও স্টাফ"
+
+#: includes/class-admin.php
+msgid "All Staff"
+msgstr "সকল স্টাফ"
+
+#: includes/class-admin.php
+msgid "Add New Staff"
+msgstr "নতুন স্টাফ যোগ করুন"
+
+#: includes/class-admin.php
+msgid "Staff Settings"
+msgstr "সেটিংস"
+
+#: includes/class-admin.php
+msgid "Site Snapshot"
+msgstr "সাইটের তথ্য যাচাই"
+
+#: includes/class-admin.php
+msgid "You are not allowed to do that."
+msgstr "এই কাজের অনুমতি আপনার নেই।"
+
+#: includes/class-admin.php
+msgid "Search by name"
+msgstr "নাম দিয়ে খুঁজুন"
+
+#: includes/class-admin.php
+msgid "A staff profile is attached to an existing WordPress account, so that person's published news appears on it automatically."
+msgstr "স্টাফ প্রোফাইল বিদ্যমান ওয়ার্ডপ্রেস অ্যাকাউন্টের সঙ্গে যুক্ত থাকে, তাই ওই ব্যক্তির প্রকাশিত সংবাদ নিজে থেকেই সেখানে দেখা যায়।"
+
+#: includes/class-admin.php
+msgid "Account"
+msgstr "অ্যাকাউন্ট"
+
+#: includes/class-admin.php
+msgid "Choose…"
+msgstr "বেছে নিন…"
+
+#: includes/class-admin.php
+msgid "Continue"
+msgstr "এগিয়ে যান"
+
+#: includes/class-admin.php
+msgid "Every eligible account already has a staff profile."
+msgstr "সব উপযুক্ত অ্যাকাউন্টের স্টাফ প্রোফাইল আছে।"
+
+#: includes/class-admin.php
+msgid "Is the person new? Create an account first, then return here."
+msgstr "নতুন ব্যক্তি? আগে তাঁর অ্যাকাউন্ট তৈরি করে এখানে ফিরে আসুন।"
+
+#: includes/class-admin.php
+msgid "Create their WordPress account"
+msgstr "ওয়ার্ডপ্রেস অ্যাকাউন্ট তৈরি করুন"
+
+#: includes/class-admin.php
+msgid "Edit staff"
+msgstr "স্টাফ সম্পাদনা"
+
+#: includes/class-admin.php
+msgid "New staff profile"
+msgstr "নতুন স্টাফ প্রোফাইল"
+
+#: includes/class-admin.php
+msgid "Some fields are pre-filled from the existing WordPress profile. Check them: nothing is saved or published until you press Save."
+msgstr "কিছু ঘর বিদ্যমান ওয়ার্ডপ্রেস প্রোফাইল থেকে পূরণ করা আছে। যাচাই করুন: ‘সংরক্ষণ করুন’ না চাপা পর্যন্ত কিছুই সংরক্ষিত বা প্রকাশিত হবে না।"
+
+#: includes/class-admin.php
+msgid "Publishing"
+msgstr "প্রকাশনা"
+
+#: includes/class-admin.php
+msgid "Profile status"
+msgstr "প্রোফাইলের অবস্থা"
+
+#: includes/class-admin.php
+msgid "Visibility"
+msgstr "দৃশ্যমানতা"
+
+#: includes/class-admin.php
+msgid "The full profile and QR code appear only when the status is Approved and the visibility is Public."
+msgstr "অবস্থা ‘অনুমোদিত’ এবং দৃশ্যমানতা ‘উন্মুক্ত’ হলেই পূর্ণ প্রোফাইল ও কিউআর কোড দেখা যাবে।"
+
+#: includes/class-admin.php
+msgid "Profile slug"
+msgstr "প্রোফাইলের স্লাগ"
+
+#: includes/class-admin.php
+msgid "Previous slugs keep redirecting here, so old links and printed QR codes still work."
+msgstr "আগের স্লাগগুলো এখানেই নিয়ে আসবে, তাই পুরোনো লিংক ও ছাপানো কিউআর কোড কাজ করবে।"
+
+#: includes/class-admin.php
+msgid "Save"
+msgstr "সংরক্ষণ করুন"
+
+#: includes/class-admin.php
+msgid "WordPress role"
+msgstr "ওয়ার্ডপ্রেস ভূমিকা"
+
+#: includes/class-admin.php
+msgid "Published news"
+msgstr "প্রকাশিত সংবাদ"
+
+#: includes/class-admin.php
+msgid "Edit WordPress account"
+msgstr "ওয়ার্ডপ্রেস অ্যাকাউন্ট সম্পাদনা"
+
+#: includes/class-admin.php
+msgid "Remove from staff list"
+msgstr "স্টাফ তালিকা থেকে সরান"
+
+#: includes/class-admin.php
+msgid "Keeps the account, the articles and the saved profile details."
+msgstr "অ্যাকাউন্ট, সংবাদ ও সংরক্ষিত প্রোফাইল তথ্য থেকে যাবে।"
+
+#: includes/class-admin.php
+msgid "Profile page and QR code"
+msgstr "প্রোফাইল পাতা ও কিউআর কোড"
+
+#: includes/class-admin.php
+msgid "The QR code appears here once the profile is Approved and Public."
+msgstr "প্রোফাইল অনুমোদিত ও উন্মুক্ত হলে এখানে কিউআর কোড দেখা যাবে।"
+
+#: includes/class-admin.php
+msgid "Choose photo"
+msgstr "ছবি বেছে নিন"
+
+#: includes/class-admin.php
+msgid "Remove"
+msgstr "সরান"
+
+#: includes/class-admin.php
+msgid "Saved, except for the following:"
+msgstr "সংরক্ষিত হয়েছে, তবে নিচেরগুলো বাদে:"
+
+#: includes/class-admin.php
+msgid "Staff profile saved."
+msgstr "স্টাফ প্রোফাইল সংরক্ষিত হয়েছে।"
+
+#: includes/class-admin.php
+msgid "Removed from the staff list. The account and articles are unchanged."
+msgstr "স্টাফ তালিকা থেকে সরানো হয়েছে। অ্যাকাউন্ট ও সংবাদ অপরিবর্তিত আছে।"
+
+#: includes/class-admin.php
+msgid "Editors"
+msgstr "সম্পাদক"
+
+#: includes/class-admin.php
+msgid "Allow Editors to manage staff profiles"
+msgstr "সম্পাদকদের স্টাফ প্রোফাইল পরিচালনার অনুমতি দিন"
+
+#: includes/class-admin.php
+msgid "Editors can never edit an administrator profile or change these settings."
+msgstr "সম্পাদকেরা কখনো প্রশাসকের প্রোফাইল বা এই সেটিংস বদলাতে পারবেন না।"
+
+#: includes/class-admin.php
+msgid "Interface language"
+msgstr "ইন্টারফেসের ভাষা"
+
+#: includes/class-admin.php
+msgid "Bengali"
+msgstr "বাংলা"
+
+#: includes/class-admin.php
+msgid "Same as the WordPress site language"
+msgstr "ওয়ার্ডপ্রেস সাইটের ভাষা অনুযায়ী"
+
+#: includes/class-admin.php
+msgid "Applies to the public site and the sign-in screen. Each person's own dashboard language is respected."
+msgstr "ওয়েবসাইট ও লগইন পাতার জন্য প্রযোজ্য। ড্যাশবোর্ডে প্রত্যেকের নিজের বেছে নেওয়া ভাষাই থাকবে।"
+
+#: includes/class-admin.php
+msgid "Dashboard branding"
+msgstr "ড্যাশবোর্ডের ব্র্যান্ডিং"
+
+#: includes/class-admin.php
+msgid "Use Agrani Sangbad branding and newsroom widgets"
+msgstr "অগ্রণী সংবাদের ব্র্যান্ডিং ও বার্তাকক্ষের উইজেট ব্যবহার করুন"
+
+#: includes/class-admin.php
+msgid "Default sharing image"
+msgstr "শেয়ারের ডিফল্ট ছবি"
+
+#: includes/class-admin.php
+msgid "Shown on Facebook and elsewhere for news without a featured image. Best at 1200×630."
+msgstr "যে সংবাদে ছবি নেই, ফেসবুক ও অন্য মাধ্যমে শেয়ার করলে এই ছবি দেখা যাবে। আদর্শ মাপ ১২০০×৬৩০।"
+
+#: includes/class-admin.php
+msgid "Departments"
+msgstr "বিভাগসমূহ"
+
+#: includes/class-admin.php
+msgid "One per line."
+msgstr "প্রতি লাইনে একটি।"
+
+#: includes/class-admin.php
+msgid "Staff types"
+msgstr "স্টাফের ধরন"
+
+#: includes/class-admin.php
+msgid "QR card logo"
+msgstr "কিউআর কার্ড ও ড্যাশবোর্ডের লোগো"
+
+#: includes/class-admin.php
+msgid "Choose logo"
+msgstr "লোগো বেছে নিন"
+
+#: includes/class-admin.php
+msgid "Leave empty to use the site logo from the Customizer, or the site name if there is none."
+msgstr "খালি রাখলে সাইটের লোগো, লোগো না থাকলে সাইটের নাম ব্যবহার হবে।"
+
+#: includes/class-admin.php
+msgid "Settings saved."
+msgstr "সেটিংস সংরক্ষিত হয়েছে।"
+
+#: includes/class-admin.php
+msgid "Reads the database and changes nothing. Download a snapshot before switching themes, then upload it afterwards to confirm no content changed."
+msgstr "এটি শুধু তথ্য পড়ে, কিছু বদলায় না। থিম বদলের আগে তথ্যফাইল নামিয়ে রাখুন, পরে সেটি দিয়ে মিলিয়ে দেখুন কোনো সংবাদ বা তথ্য বদলেছে কি না।"
+
+#: includes/class-admin.php
+msgid "These differ from the uploaded snapshot:"
+msgstr "আগের তথ্যফাইলের সঙ্গে এই পার্থক্যগুলো পাওয়া গেছে:"
+
+#: includes/class-admin.php
+msgid "No content differences from the uploaded snapshot."
+msgstr "আগের তথ্যফাইলের সঙ্গে কোনো পার্থক্য নেই।"
+
+#: includes/class-admin.php
+msgid "Download snapshot"
+msgstr "তথ্যফাইল ডাউনলোড"
+
+#: includes/class-admin.php
+msgid "Earlier snapshot"
+msgstr "আগের তথ্যফাইল"
+
+#: includes/class-admin.php
+msgid "Compare"
+msgstr "মিলিয়ে দেখুন"
+
+#: includes/class-admin.php
+msgid "What depends on SmartMag"
+msgstr "যা স্মার্টম্যাগের ওপর নির্ভরশীল"
+
+#: includes/class-admin.php
+msgid "Content"
+msgstr "বিষয়বস্তু"
+
+#: includes/class-admin.php
+msgid "None"
+msgstr "নেই"
+
+#: includes/class-admin.php
+msgid "Choose a snapshot file downloaded from this page."
+msgstr "এই পাতা থেকে নামানো একটি তথ্যফাইল বেছে নিন।"
+
+#: includes/class-ads.php
+msgid "Below the main menu"
+msgstr "প্রধান মেনুর নিচে"
+
+#: includes/class-ads.php
+msgid "Before the article text"
+msgstr "সংবাদের লেখার আগে"
+
+#: includes/class-ads.php
+msgid "Inside the article text"
+msgstr "সংবাদের লেখার ভেতরে"
+
+#: includes/class-ads.php
+msgid "After the article text"
+msgstr "সংবাদের লেখার শেষে"
+
+#: includes/class-ads.php
+msgid "Top of the sidebar"
+msgstr "সাইডবারের ওপরে"
+
+#: includes/class-ads.php
+msgid "Above the footer"
+msgstr "ফুটারের ওপরে"
+
+#: includes/class-ads.php
+msgid "Advertisement"
+msgstr "বিজ্ঞাপন"
+
+#: includes/class-ads.php
+msgid "Advertisements"
+msgstr "বিজ্ঞাপন ব্যবস্থাপনা"
+
+#: includes/class-ads.php
+msgid "Paste the code from your advertising network, or an image link. An empty box shows nothing. Used by the AgraniSangbad theme."
+msgstr "বিজ্ঞাপনের কোড অথবা লিংকসহ ছবির কোড এখানে দিন। ঘর খালি থাকলে কিছু দেখা যাবে না। AgraniSangbad থিমে এগুলো ব্যবহৃত হয়।"
+
+#: includes/class-ads.php
+msgid "Your account may not save HTML code, so these boxes are read-only."
+msgstr "আপনার অ্যাকাউন্টের এইচটিএমএল কোড সংরক্ষণের অনুমতি নেই, তাই ঘরগুলো শুধু দেখা যাবে।"
+
+#: includes/class-ads.php
+msgid "Show after paragraph"
+msgstr "যত নম্বর অনুচ্ছেদের পরে"
+
+#: includes/class-ads.php
+msgid "Advertisements saved."
+msgstr "বিজ্ঞাপন সংরক্ষিত হয়েছে।"
+
+#: includes/class-brand.php
+msgid "Newsroom sign-in"
+msgstr "বার্তাকক্ষে প্রবেশ"
+
+#: includes/class-brand.php
+msgid "About WordPress"
+msgstr "ওয়ার্ডপ্রেস সম্পর্কে"
+
+#: includes/class-brand.php
+msgid "%s newsroom dashboard, powered by WordPress"
+msgstr "%s বার্তাকক্ষ ড্যাশবোর্ড, ওয়ার্ডপ্রেসে পরিচালিত"
+
+#: includes/class-brand.php
+msgid "Dashboard"
+msgstr "ড্যাশবোর্ড"
+
+#: includes/class-brand.php
+msgid "Media"
+msgstr "মিডিয়া"
+
+#: includes/class-brand.php
+msgid "Comments"
+msgstr "মন্তব্য"
+
+#: includes/class-brand.php
+msgid "Pages"
+msgstr "পাতা"
+
+#: includes/class-brand.php
+msgid "Appearance"
+msgstr "সাইটের সাজ"
+
+#: includes/class-brand.php
+msgid "Plugins"
+msgstr "প্লাগইন"
+
+#: includes/class-brand.php
+msgid "User accounts"
+msgstr "ব্যবহারকারী"
+
+#: includes/class-brand.php
+msgid "My account"
+msgstr "আমার অ্যাকাউন্ট"
+
+#: includes/class-brand.php
+msgid "Tools"
+msgstr "টুলস"
+
+#: includes/class-brand.php
+msgid "Settings"
+msgstr "সেটিংস"
+
+#: includes/class-brand.php
+msgid "News"
+msgstr "সংবাদ"
+
+#: includes/class-brand.php
+msgid "News story"
+msgstr "সংবাদ"
+
+#: includes/class-brand.php
+msgid "Add news"
+msgstr "নতুন সংবাদ"
+
+#: includes/class-brand.php
+msgid "Edit news"
+msgstr "সংবাদ সম্পাদনা"
+
+#: includes/class-brand.php
+msgid "New story"
+msgstr "নতুন সংবাদ"
+
+#: includes/class-brand.php
+msgid "View news"
+msgstr "সংবাদ দেখুন"
+
+#: includes/class-brand.php
+msgid "Search news"
+msgstr "সংবাদ খুঁজুন"
+
+#: includes/class-brand.php
+msgid "No news found."
+msgstr "কোনো সংবাদ পাওয়া যায়নি।"
+
+#: includes/class-brand.php
+msgid "No news found in Trash."
+msgstr "ট্র্যাশে কোনো সংবাদ নেই।"
+
+#: includes/class-brand.php
+msgid "All news"
+msgstr "সকল সংবাদ"
+
+#: includes/class-dashboard.php
+msgid "News at a glance"
+msgstr "এক নজরে সংবাদ"
+
+#: includes/class-dashboard.php
+msgid "Latest published news"
+msgstr "সর্বশেষ প্রকাশিত সংবাদ"
+
+#: includes/class-dashboard.php
+msgid "Quick news"
+msgstr "দ্রুত সংবাদ প্রকাশ"
+
+#: includes/class-dashboard.php
+msgid "Recent changes"
+msgstr "সাম্প্রতিক কার্যক্রম"
+
+#: includes/class-dashboard.php
+msgid "Write news"
+msgstr "সংবাদ লিখুন"
+
+#: includes/class-dashboard.php
+msgid "View site"
+msgstr "সাইট দেখুন"
+
+#: includes/class-dashboard.php
+msgid "My drafts"
+msgstr "আমার খসড়া"
+
+#: includes/class-dashboard.php
+msgid "Draft news"
+msgstr "খসড়া সংবাদ"
+
+#: includes/class-dashboard.php
+msgid "My news awaiting review"
+msgstr "আমার অপেক্ষমাণ সংবাদ"
+
+#: includes/class-dashboard.php
+msgid "News awaiting review"
+msgstr "অপেক্ষমাণ সংবাদ"
+
+#: includes/class-dashboard.php
+msgid "My scheduled news"
+msgstr "আমার নির্ধারিত সংবাদ"
+
+#: includes/class-dashboard.php
+msgid "Scheduled news"
+msgstr "নির্ধারিত সংবাদ"
+
+#: includes/class-dashboard.php
+msgid "Total news"
+msgstr "মোট সংবাদ"
+
+#: includes/class-dashboard.php
+msgid "Writers and staff"
+msgstr "লেখক ও স্টাফ"
+
+#: includes/class-dashboard.php
+msgid "(no title)"
+msgstr "(শিরোনাম নেই)"
+
+#: includes/class-dashboard.php
+msgid "Published"
+msgstr "প্রকাশিত"
+
+#: includes/class-dashboard.php
+msgid "Draft"
+msgstr "খসড়া"
+
+#: includes/class-dashboard.php
+msgid "Awaiting review"
+msgstr "অপেক্ষমাণ"
+
+#: includes/class-dashboard.php
+msgid "Scheduled"
+msgstr "নির্ধারিত"
+
+#: includes/class-dashboard.php
+msgid "Headline"
+msgstr "শিরোনাম"
+
+#: includes/class-dashboard.php
+msgid "News text"
+msgstr "সংবাদের লেখা"
+
+#: includes/class-dashboard.php
+msgid "Category"
+msgstr "ক্যাটাগরি"
+
+#: includes/class-dashboard.php
+msgid "Publish"
+msgstr "প্রকাশ করুন"
+
+#: includes/class-dashboard.php
+msgid "Send for review"
+msgstr "পর্যালোচনার জন্য পাঠান"
+
+#: includes/class-dashboard.php
+msgid "Save draft"
+msgstr "খসড়া রাখুন"
+
+#: includes/class-dashboard.php
+msgid "Enter a headline and the news text."
+msgstr "শিরোনাম ও সংবাদের লেখা দিন।"
+
+#: includes/class-dashboard.php
+msgid "News published. Add a featured image so it looks right when shared."
+msgstr "সংবাদ প্রকাশিত হয়েছে। শেয়ারে ঠিকমতো দেখাতে একটি ফিচার ছবি যোগ করুন।"
+
+#: includes/class-dashboard.php
+msgid "Sent for review."
+msgstr "পর্যালোচনার জন্য পাঠানো হয়েছে।"
+
+#: includes/class-dashboard.php
+msgid "Draft saved."
+msgstr "খসড়া সংরক্ষিত হয়েছে।"
+
+#: includes/class-qr.php
+msgid "Link copied"
+msgstr "লিংক কপি হয়েছে"
+
+#: includes/class-qr.php
+msgid "That did not work. Please try again."
+msgstr "কাজটি করা যায়নি। আবার চেষ্টা করুন।"
+
+#: includes/class-qr.php
+msgid "QR code"
+msgstr "কিউআর কোড"
+
+#: includes/class-qr.php
+msgid "Download QR card"
+msgstr "কিউআর কার্ড ডাউনলোড"
+
+#: includes/class-qr.php
+msgid "Print"
+msgstr "প্রিন্ট"
+
+#: includes/class-qr.php
+msgid "Copy link"
+msgstr "লিংক কপি"
+
+#: includes/class-staff-table.php
+msgid "Full name"
+msgstr "পুরো নাম"
+
+#: includes/class-staff-table.php
+msgid "Photo"
+msgstr "ছবি"
+
+#: includes/class-staff-table.php
+msgid "Designation"
+msgstr "পদবি"
+
+#: includes/class-staff-table.php
+msgid "Department"
+msgstr "বিভাগ"
+
+#: includes/class-staff-table.php
+msgid "Profile URL"
+msgstr "প্রোফাইলের ঠিকানা"
+
+#: includes/class-staff-table.php
+msgid "All roles"
+msgstr "সব ভূমিকা"
+
+#: includes/class-staff-table.php
+msgid "All departments"
+msgstr "সব বিভাগ"
+
+#: includes/class-staff-table.php
+msgid "All statuses"
+msgstr "সব অবস্থা"
+
+#: includes/class-staff-table.php
+msgid "Public"
+msgstr "উন্মুক্ত"
+
+#: includes/class-staff-table.php
+msgid "Private"
+msgstr "সীমিত"
+
+#: includes/class-staff-table.php
+msgid "Hidden"
+msgstr "গোপন"
+
+#: includes/class-staff-table.php
+msgid "Filter"
+msgstr "ছাঁকুন"
+
+#: includes/class-staff-table.php
+msgid "No staff profiles match."
+msgstr "মিলে যাওয়া কোনো স্টাফ প্রোফাইল নেই।"
+
+#: includes/class-staff-table.php
+msgid "Add a staff member"
+msgstr "স্টাফ যোগ করুন"
+
+#: includes/class-staff-table.php
+msgid "Edit"
+msgstr "সম্পাদনা"
+
+#: includes/class-staff-table.php
+msgid "View QR code"
+msgstr "কিউআর কোড দেখুন"
+
+#: includes/class-staff-table.php
+msgid "Available"
+msgstr "আছে"
+
+#: includes/class-staff.php
+msgid "Profile photo"
+msgstr "প্রোফাইল ছবি"
+
+#: includes/class-staff.php
+msgid "Basic information"
+msgstr "মৌলিক তথ্য"
+
+#: includes/class-staff.php
+msgid "Shown on the byline. Leave empty to use the WordPress display name."
+msgstr "সংবাদে এই নাম দেখা যাবে। খালি রাখলে ওয়ার্ডপ্রেসের প্রদর্শিত নাম ব্যবহার হবে।"
+
+#: includes/class-staff.php
+msgid "Bengali name"
+msgstr "বাংলা নাম"
+
+#: includes/class-staff.php
+msgid "English name"
+msgstr "ইংরেজি নাম"
+
+#: includes/class-staff.php
+msgid "Staff type"
+msgstr "স্টাফের ধরন"
+
+#: includes/class-staff.php
+msgid "For internal organisation only. Not shown publicly."
+msgstr "শুধু অভ্যন্তরীণ ব্যবহারের জন্য। পাঠক দেখবেন না।"
+
+#: includes/class-staff.php
+msgid "Public designation"
+msgstr "প্রকাশ্য পদবি"
+
+#: includes/class-staff.php
+msgid "The public job title, e.g. সম্পাদক ও প্রকাশক. Independent of the WordPress role."
+msgstr "পাঠক যে পদবি দেখবেন, যেমন: সম্পাদক ও প্রকাশক। ওয়ার্ডপ্রেস ভূমিকার সঙ্গে এর সম্পর্ক নেই।"
+
+#: includes/class-staff.php
+msgid "Short biography"
+msgstr "সংক্ষিপ্ত পরিচিতি"
+
+#: includes/class-staff.php
+msgid "Shown under every article and at the top of the profile."
+msgstr "প্রতিটি সংবাদের নিচে ও প্রোফাইলের ওপরে দেখা যাবে।"
+
+#: includes/class-staff.php
+msgid "Detailed biography"
+msgstr "বিস্তারিত পরিচিতি"
+
+#: includes/class-staff.php
+msgid "Organization"
+msgstr "প্রতিষ্ঠান"
+
+#: includes/class-staff.php
+msgid "Professional information"
+msgstr "পেশাগত তথ্য"
+
+#: includes/class-staff.php
+msgid "Position"
+msgstr "পদ"
+
+#: includes/class-staff.php
+msgid "Joining date"
+msgstr "যোগদানের তারিখ"
+
+#: includes/class-staff.php
+msgid "Reporting location"
+msgstr "কর্মস্থল"
+
+#: includes/class-staff.php
+msgid "Professional experience"
+msgstr "পেশাগত অভিজ্ঞতা"
+
+#: includes/class-staff.php
+msgid "Areas of expertise"
+msgstr "বিশেষ দক্ষতা"
+
+#: includes/class-staff.php
+msgid "Separate with commas."
+msgstr "কমা দিয়ে আলাদা করুন।"
+
+#: includes/class-staff.php
+msgid "Qualifications"
+msgstr "শিক্ষাগত যোগ্যতা"
+
+#: includes/class-staff.php
+msgid "Facebook"
+msgstr "ফেসবুক"
+
+#: includes/class-staff.php
+msgid "Public contact and social links"
+msgstr "প্রকাশ্য যোগাযোগ ও সামাজিক মাধ্যম"
+
+#: includes/class-staff.php
+msgid "LinkedIn"
+msgstr "লিংকডইন"
+
+#: includes/class-staff.php
+msgid "X / Twitter"
+msgstr "এক্স / টুইটার"
+
+#: includes/class-staff.php
+msgid "Instagram"
+msgstr "ইনস্টাগ্রাম"
+
+#: includes/class-staff.php
+msgid "Personal website"
+msgstr "ব্যক্তিগত ওয়েবসাইট"
+
+#: includes/class-staff.php
+msgid "Public professional email"
+msgstr "প্রকাশ্য পেশাগত ইমেইল"
+
+#: includes/class-staff.php
+msgid "Will be visible to everyone. The account email is never used."
+msgstr "সবাই দেখতে পাবেন। অ্যাকাউন্টের ইমেইল কখনো ব্যবহার করা হয় না।"
+
+#: includes/class-staff.php
+msgid "Public contact number"
+msgstr "প্রকাশ্য যোগাযোগ নম্বর"
+
+#: includes/class-staff.php
+msgid "Will be visible to everyone."
+msgstr "সবাই দেখতে পাবেন।"
+
+#: includes/class-staff.php
+msgid "Public – full profile page and QR code"
+msgstr "উন্মুক্ত – পূর্ণ প্রোফাইল ও কিউআর কোড"
+
+#: includes/class-staff.php
+msgid "Private – name and published news only"
+msgstr "সীমিত – শুধু নাম ও প্রকাশিত সংবাদ"
+
+#: includes/class-staff.php
+msgid "Hidden – profile URL returns “not found”"
+msgstr "গোপন – প্রোফাইলের ঠিকানা পাওয়া যাবে না"
+
+#: includes/class-staff.php
+msgid "Approved"
+msgstr "অনুমোদিত"
+
+#: includes/class-staff.php
+msgid "The profile slug may contain only lowercase English letters, numbers and single hyphens."
+msgstr "প্রোফাইলের স্লাগে শুধু ছোট হাতের ইংরেজি অক্ষর, সংখ্যা ও একক হাইফেন থাকতে পারবে।"
+
+#: includes/class-staff.php
+msgid "That profile slug belongs, or used to belong, to another person."
+msgstr "এই স্লাগটি অন্য একজনের, অথবা আগে অন্য একজনের ছিল।"
+
+#: includes/class-staff.php
+msgid "The profile photo must be an image from the media library."
+msgstr "প্রোফাইল ছবি মিডিয়া লাইব্রেরির একটি ছবি হতে হবে।"
+
+#: includes/class-staff.php
+msgid "%s: enter a full web address starting with https://"
+msgstr "%s: https:// দিয়ে শুরু পূর্ণ ওয়েব ঠিকানা দিন"
+
+#: includes/class-staff.php
+msgid "%s: this is not a valid email address."
+msgstr "%s: ইমেইল ঠিকানাটি সঠিক নয়।"
+
+#: includes/class-staff.php
+msgid "%s: this is not a valid date."
+msgstr "%s: তারিখটি সঠিক নয়।"
+
+#: includes/elementor-widgets.php
+msgid "All categories"
+msgstr "সব ক্যাটাগরি"
+
+#: includes/elementor-widgets.php
+msgid "Heading"
+msgstr "শিরোনাম"
+
+#: includes/elementor-widgets.php
+msgid "Layout"
+msgstr "বিন্যাস"
+
+#: includes/elementor-widgets.php
+msgid "Lead story with side stories"
+msgstr "প্রধান সংবাদ ও পাশে ছোট সংবাদ"
+
+#: includes/elementor-widgets.php
+msgid "Grid"
+msgstr "গ্রিড"
+
+#: includes/elementor-widgets.php
+msgid "List with small images"
+msgstr "ছোট ছবিসহ তালিকা"
+
+#: includes/elementor-widgets.php
+msgid "Columns (grid)"
+msgstr "কলাম (গ্রিড)"
+
+#: includes/elementor-widgets.php
+msgid "Number of stories"
+msgstr "সংবাদের সংখ্যা"
+
+#: includes/elementor-widgets.php
+msgid "Skip first"
+msgstr "শুরু থেকে বাদ দিন"
+
+#: includes/elementor-widgets.php
+msgid "Show excerpts"
+msgstr "সারাংশ দেখান"
+
+#: includes/elementor-widgets.php
+msgid "Imported block"
+msgstr "পুরোনো ব্লক"
+
+#: includes/elementor-widgets.php
+msgid "Columns"
+msgstr "কলাম"
+
+#: includes/elementor-widgets.php
+msgid "Ad / HTML code"
+msgstr "বিজ্ঞাপন / এইচটিএমএল কোড"
+
+#: includes/icons.php
+msgid "X"
+msgstr "এক্স"
+
+#: includes/icons.php
+msgid "YouTube"
+msgstr "ইউটিউব"
+
+#: includes/icons.php
+msgid "Telegram"
+msgstr "টেলিগ্রাম"
+
+#: includes/icons.php
+msgid "WhatsApp"
+msgstr "হোয়াটসঅ্যাপ"
+
+#: includes/icons.php
+msgid "TikTok"
+msgstr "টিকটক"
+
+#: includes/icons.php
+msgid "Threads"
+msgstr "থ্রেডস"
+
+#: templates/profile.php
+msgid "Joined"
+msgstr "যোগদান"
+
+#: templates/profile.php
+msgid "Experience"
+msgstr "অভিজ্ঞতা"
+
+#: templates/profile.php
+msgid "Website"
+msgstr "ওয়েবসাইট"
+
+#: templates/profile.php
+msgid "Email"
+msgstr "ইমেইল"
+
+#: templates/profile.php
+msgid "About"
+msgstr "পরিচিতি"
+
+#: templates/profile.php
+msgid "Previous"
+msgstr "পূর্ববর্তী"
+
+#: templates/profile.php
+msgid "Next"
+msgstr "পরবর্তী"
+
+#: templates/profile.php
+msgid "Page"
+msgstr "পাতা"
+
+#: templates/profile.php
+msgid "No news published yet."
+msgstr "এখনো কোনো সংবাদ প্রকাশিত হয়নি।"

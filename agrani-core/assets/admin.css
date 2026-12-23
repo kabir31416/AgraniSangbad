@@ -12,3 +12,18 @@
 .agrani-state--hidden{background:#f7dcdc;color:#7a1515}
 .toplevel_page_agrani-staff .column-photo{width:60px}
 @media (max-width:960px){.agrani-edit form{grid-template-columns:1fr}}
+.agrani-welcome{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;padding:28px 32px;background:#fff}
+.agrani-welcome img{display:block;max-width:min(320px,100%);max-height:80px}
+.agrani-welcome h2{margin:0;font-size:28px}
+.welcome-panel:has(.agrani-welcome){background:#fff}
+.agrani-counts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px;margin:0}
+.agrani-counts li{margin:0}
+.agrani-counts a{color:#3c434a;text-decoration:none}
+.agrani-counts a:hover{text-decoration:underline}
+.agrani-counts strong{display:block;color:#1d2327;font-size:26px;line-height:1.4}
+.agrani-stories{margin:0}
+.agrani-stories li{margin:0;padding:9px 0;border-bottom:1px solid #f0f0f1}
+.agrani-stories li:last-child{border:0}
+.agrani-stories a{display:block;font-size:14px;line-height:1.5}
+.agrani-stories span{color:#646970}
+.agrani-quick label{display:block;margin-bottom:4px;font-weight:600}
