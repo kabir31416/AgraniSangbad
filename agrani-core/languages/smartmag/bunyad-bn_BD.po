@@ -1,0 +1,685 @@
+# Bengali texts for the "bunyad" text domain.
+msgid ""
+msgstr ""
+"Language: bn_BD\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Page Not Found!"
+msgstr "পাতাটি পাওয়া যায়নি!"
+
+msgid "404"
+msgstr "৪০৪"
+
+msgid "We're sorry, but we can't find the page you were looking for. It's probably some thing we've done wrong but now we know about it and we'll try to fix it. In the meantime, try one of these options:"
+msgstr "দুঃখিত, আপনি যে পাতাটি খুঁজছেন তা পাওয়া যাচ্ছে না। ঠিকানাটি ভুল হতে পারে, অথবা পাতাটি সরানো হয়েছে। নিচের যেকোনো একটি চেষ্টা করুন:"
+
+msgid "Go to Previous Page"
+msgstr "আগের পাতায় ফিরে যান"
+
+msgid "Go to Homepage"
+msgstr "প্রচ্ছদে যান"
+
+msgid "This post is password protected. Enter the password to view comments."
+msgstr "লেখাটি পাসওয়ার্ড দিয়ে সুরক্ষিত। মন্তব্য দেখতে পাসওয়ার্ড দিন।"
+
+msgid "Add A Comment"
+msgstr "মন্তব্য করুন"
+
+msgid "View 1 Comment"
+msgstr "১টি মন্তব্য দেখুন"
+
+msgid "View % Comments"
+msgstr "%টি মন্তব্য দেখুন"
+
+msgid "&larr; Older Comments"
+msgstr "&larr; আগের মন্তব্য"
+
+msgid "Newer Comments &rarr;"
+msgstr "পরের মন্তব্য &rarr;"
+
+msgid "Comments are closed."
+msgstr "মন্তব্য করার সুযোগ বন্ধ আছে।"
+
+msgid "Name"
+msgstr "নাম"
+
+msgid "Email"
+msgstr "ইমেইল"
+
+msgid "Website"
+msgstr "ওয়েবসাইট"
+
+msgid "Save my name, email, and website in this browser for the next time I comment."
+msgstr "পরের বার মন্তব্যের জন্য আমার নাম, ইমেইল ও ওয়েবসাইট এই ব্রাউজারে সংরক্ষণ করুন।"
+
+msgid "Leave A Reply"
+msgstr "মন্তব্য করুন"
+
+msgid "Reply To %s"
+msgstr "%s-এর মন্তব্যের জবাব দিন"
+
+msgid "Logged in as <a href=\"%1$s\">%2$s</a>. <a href=\"%3$s\" title=\"Log out of this account\">Log out?</a>"
+msgstr "<a href=\"%1$s\">%2$s</a> হিসেবে প্রবেশ করেছেন। <a href=\"%3$s\" title=\"এই অ্যাকাউন্ট থেকে বের হোন\">বের হবেন?</a>"
+
+msgid "Your Comment"
+msgstr "আপনার মন্তব্য"
+
+msgid "Post Comment"
+msgstr "মন্তব্য পাঠান"
+
+msgid "Cancel Reply"
+msgstr "বাতিল করুন"
+
+msgctxt "woocommerce"
+msgid "SKU:"
+msgstr "পণ্য কোড:"
+
+msgctxt "woocommerce"
+msgid "N/A"
+msgstr "নেই"
+
+msgctxt "woocommerce"
+msgid "Category:"
+msgstr "বিভাগ:"
+
+msgctxt "woocommerce"
+msgid "Tag:"
+msgstr "বিষয়:"
+
+msgid "Search..."
+msgstr "খুঁজুন..."
+
+msgid "Submit"
+msgstr "খুঁজুন"
+
+msgid "Type above and press %1$sEnter%2$s to search. Press %1$sEsc%2$s to cancel."
+msgstr "ওপরে লিখে খুঁজতে %1$sএন্টার%2$s চাপুন। বাতিল করতে %1$sএসকেপ%2$s চাপুন।"
+
+msgid "Pingback:"
+msgstr "পিংব্যাক:"
+
+msgid "Edit"
+msgstr "সম্পাদনা"
+
+msgid "on"
+msgstr "তারিখ"
+
+msgid " at "
+msgstr ", "
+
+msgid "Your comment is awaiting moderation."
+msgstr "আপনার মন্তব্য অনুমোদনের অপেক্ষায় আছে।"
+
+msgid "Reply"
+msgstr "জবাব দিন"
+
+msgid "Load More"
+msgstr "আরও দেখুন"
+
+msgid "Facebook"
+msgstr "ফেসবুক"
+
+msgid "X (Twitter)"
+msgstr "এক্স (টুইটার)"
+
+msgid "Pinterest"
+msgstr "পিন্টারেস্ট"
+
+msgid "Instagram"
+msgstr "ইনস্টাগ্রাম"
+
+msgid "Tumblr"
+msgstr "টাম্বলার"
+
+msgid "BlogLovin"
+msgstr "ব্লগলাভিন"
+
+msgid "LinkedIn"
+msgstr "লিংকডইন"
+
+msgid "Dribble"
+msgstr "ড্রিবল"
+
+msgid "Sorry, no results!"
+msgstr "দুঃখিত, কোনো ফলাফল পাওয়া যায়নি!"
+
+msgid "See All Results"
+msgstr "সব ফলাফল দেখুন"
+
+msgid "Trending"
+msgstr "আলোচিত"
+
+msgid "Menu"
+msgstr "মেনু"
+
+msgid "Switch to Dark Design - easier on eyes."
+msgstr "চোখের আরামের জন্য গাঢ় রঙে দেখুন।"
+
+msgid "Switch to Light Design."
+msgstr "হালকা রঙে দেখুন।"
+
+msgid "Search"
+msgstr "খুঁজুন"
+
+msgid "Close Menu"
+msgstr "মেনু বন্ধ করুন"
+
+msgid "Logout"
+msgstr "বের হোন"
+
+msgctxt "Categories Mega Menu"
+msgid "Featured"
+msgstr "নির্বাচিত"
+
+msgctxt "Categories Mega Menu"
+msgid "Recent"
+msgstr "সাম্প্রতিক"
+
+msgid "View All"
+msgstr "সব দেখুন"
+
+msgid "Register Now!"
+msgstr "এখনই নিবন্ধন করুন!"
+
+msgid "Already registered? %1$sLogin%2$s."
+msgstr "আগেই নিবন্ধন করেছেন? %1$sপ্রবেশ করুন%2$s।"
+
+msgid "Your Username"
+msgstr "আপনার ইউজারনেম"
+
+msgid "Your Email"
+msgstr "আপনার ইমেইল"
+
+msgid "Register"
+msgstr "নিবন্ধন করুন"
+
+msgid "A password will be e-mailed to you."
+msgstr "পাসওয়ার্ড আপনার ইমেইলে পাঠানো হবে।"
+
+msgctxt "aria"
+msgid "Sign In or Register"
+msgstr "প্রবেশ অথবা নিবন্ধন"
+
+msgid "Close modal"
+msgstr "বন্ধ করুন"
+
+msgid "or with email"
+msgstr "অথবা ইমেইল দিয়ে"
+
+msgid "Login to your account below."
+msgstr "নিচে আপনার অ্যাকাউন্টে প্রবেশ করুন।"
+
+msgid "Login below or {register}."
+msgstr "নিচে প্রবেশ করুন অথবা {register}।"
+
+msgid "Register Now"
+msgstr "এখনই নিবন্ধন করুন"
+
+msgid "Welcome Back!"
+msgstr "আবার স্বাগতম!"
+
+msgid "Username or Email"
+msgstr "ইউজারনেম অথবা ইমেইল"
+
+msgid "Password"
+msgstr "পাসওয়ার্ড"
+
+msgid "Log In"
+msgstr "প্রবেশ করুন"
+
+msgid "Remember Me"
+msgstr "আমাকে মনে রাখুন"
+
+msgid "Lost password?"
+msgstr "পাসওয়ার্ড ভুলে গেছেন?"
+
+msgid "Showing %s of %s"
+msgstr "%2$s-এর মধ্যে %1$s"
+
+msgid "Next"
+msgstr "পরবর্তী"
+
+msgid "Prev"
+msgstr "পূর্ববর্তী"
+
+msgid "Related *Posts*"
+msgstr "সংশ্লিষ্ট *সংবাদ*"
+
+msgid "Follow Us"
+msgstr "আমাদের অনুসরণ করুন"
+
+msgctxt "Legacy Meta"
+msgid "By"
+msgstr "লিখেছেন"
+
+msgctxt "Legacy Meta"
+msgid "on"
+msgstr "তারিখ"
+
+msgid ", "
+msgstr ", "
+
+msgid "Follow on %s"
+msgstr "%s-এ অনুসরণ করুন"
+
+msgid "Add as Preferred on Google"
+msgstr "গুগলে পছন্দের উৎস হিসেবে যোগ করুন"
+
+msgid "Previous Article"
+msgstr "পূর্ববর্তী সংবাদ"
+
+msgid "Next Article"
+msgstr "পরবর্তী সংবাদ"
+
+msgid "Sponsor: {sponsor}"
+msgstr "সৌজন্যে: {sponsor}"
+
+msgid "Sponsored By: {sponsor}"
+msgstr "সৌজন্যে: {sponsor}"
+
+msgid "This post is sponsored by {sponsor}."
+msgstr "লেখাটি {sponsor}-এর সৌজন্যে প্রকাশিত।"
+
+msgid "Browsing: %s"
+msgstr "দেখছেন: %s"
+
+msgctxt "breadcrumbs"
+msgid "You are at:"
+msgstr "আপনি আছেন:"
+
+msgid "Read More"
+msgstr "বিস্তারিত পড়ুন"
+
+msgid "Share"
+msgstr "শেয়ার করুন"
+
+msgid "Share."
+msgstr "শেয়ার করুন"
+
+msgid "Pages"
+msgstr "পাতাসমূহ"
+
+msgid "Categories"
+msgstr "বিভাগসমূহ"
+
+msgid "Recent Posts"
+msgstr "সাম্প্রতিক সংবাদ"
+
+msgid "Archives"
+msgstr "আর্কাইভ"
+
+msgid "Browse Author Articles"
+msgstr "এই লেখকের সব লেখা দেখুন"
+
+msgid "%s Articles"
+msgstr "%sটি লেখা"
+
+msgctxt "bbPress"
+msgid "Started by: %1$s"
+msgstr "শুরু করেছেন: %1$s"
+
+msgctxt "bbPress"
+msgid "in: <a href=\"%1$s\">%2$s</a>"
+msgstr "বিভাগ: <a href=\"%1$s\">%2$s</a>"
+
+msgctxt "bbPress"
+msgid "Last post:"
+msgstr "সর্বশেষ পোস্ট:"
+
+msgctxt "bbPress"
+msgid "Voices"
+msgstr "অংশগ্রহণকারী"
+
+msgctxt "bbPress"
+msgid "Replies"
+msgstr "জবাব"
+
+msgctxt "bbPress"
+msgid "Posts"
+msgstr "পোস্ট"
+
+msgctxt "bbPress"
+msgid "In reply to: "
+msgstr "যার জবাবে: "
+
+msgctxt "bbPress Reply"
+msgid "on"
+msgstr "তারিখ"
+
+msgctxt "bbPress"
+msgid "in reply to: "
+msgstr "যার জবাবে: "
+
+msgctxt "bbPress"
+msgid "Topic: "
+msgstr "বিষয়: "
+
+msgctxt "bbPress"
+msgid "Topics"
+msgstr "বিষয়সমূহ"
+
+msgctxt "bbPress"
+msgid "Freshness"
+msgstr "সর্বশেষ হালনাগাদ"
+
+msgctxt "bbPress"
+msgid "Posted In: "
+msgstr "বিভাগ: "
+
+msgctxt "bbPress"
+msgid "Search for:"
+msgstr "খুঁজুন:"
+
+msgctxt "bbPress"
+msgid "Search"
+msgstr "খুঁজুন"
+
+msgctxt "bbpress"
+msgid "topics"
+msgstr "বিষয়"
+
+msgctxt "bbpress"
+msgid "replies"
+msgstr "জবাব"
+
+msgctxt "bbpress"
+msgid "posts"
+msgstr "পোস্ট"
+
+msgctxt "bbPress Freshness Author"
+msgid "by "
+msgstr "লিখেছেন "
+
+msgid "All"
+msgstr "সব"
+
+msgctxt "breadcrumbs"
+msgid "Home"
+msgstr "প্রচ্ছদ"
+
+msgctxt "breadcrumbs"
+msgid "Search Results for \"%s\""
+msgstr "“%s” খুঁজে পাওয়া ফলাফল"
+
+msgctxt "breadcrumbs"
+msgid "Error 404"
+msgstr "পাতা পাওয়া যায়নি"
+
+msgctxt "breadcrumbs"
+msgid " (Page %d)"
+msgstr " (পাতা %d)"
+
+msgctxt "breadcrumbs"
+msgid "Category: \"%s\""
+msgstr "%s"
+
+msgctxt "breadcrumbs"
+msgid "Archive for \"%s\""
+msgstr "%s আর্কাইভ"
+
+msgctxt "breadcrumbs"
+msgid "Posts Tagged \"%s\""
+msgstr "বিষয়: %s"
+
+msgctxt "breadcrumbs"
+msgid "Author: %s"
+msgstr "প্রতিবেদক: %s"
+
+msgid "In"
+msgstr "বিভাগ"
+
+msgid "Updated:"
+msgstr "হালনাগাদ:"
+
+msgid "%d Min Read"
+msgid_plural "%d Mins Read"
+msgstr[0] "পড়তে %d মিনিট"
+msgstr[1] "পড়তে %d মিনিট"
+
+msgctxt "Post Meta"
+msgid "Views"
+msgstr "বার পঠিত"
+
+msgctxt "Post Meta"
+msgid "%s Article Views"
+msgstr "%s বার পঠিত"
+
+msgctxt "Post Meta"
+msgid "By"
+msgstr "লিখেছেন"
+
+msgid "Your email address.."
+msgstr "আপনার ইমেইল ঠিকানা..."
+
+msgctxt "pagination"
+msgid "Next"
+msgstr "পরবর্তী"
+
+msgctxt "pagination"
+msgid "Previous"
+msgstr "পূর্ববর্তী"
+
+msgid "Login with %s"
+msgstr "%s দিয়ে প্রবেশ করুন"
+
+msgid "Ad Blocker Enabled!"
+msgstr "অ্যাড ব্লকার চালু আছে!"
+
+msgid "Our website is made possible by displaying online advertisements to our visitors. Please support us by disabling your Ad Blocker."
+msgstr "পাঠকদের বিজ্ঞাপন দেখিয়েই আমাদের ওয়েবসাইট চলে। অনুগ্রহ করে অ্যাড ব্লকার বন্ধ করে আমাদের সহায়তা করুন।"
+
+msgid "Search Results: %s (%d)"
+msgstr "“%s” খুঁজে %dটি ফলাফল পাওয়া গেছে"
+
+msgid "RSS"
+msgstr "আরএসএস"
+
+msgid "Google"
+msgstr "গুগল"
+
+msgid "YouTube"
+msgstr "ইউটিউব"
+
+msgid "Dribbble"
+msgstr "ড্রিবল"
+
+msgid "Flickr"
+msgstr "ফ্লিকার"
+
+msgid "SoundCloud"
+msgstr "সাউন্ডক্লাউড"
+
+msgid "Soundcloud"
+msgstr "সাউন্ডক্লাউড"
+
+msgid "Vimeo"
+msgstr "ভিমিও"
+
+msgid "Last.fm"
+msgstr "লাস্ট.এফএম"
+
+msgid "Steam"
+msgstr "স্টিম"
+
+msgid "VKontakte"
+msgstr "ভিকে"
+
+msgid "Reddit"
+msgstr "রেডিট"
+
+msgid "TikTok"
+msgstr "টিকটক"
+
+msgid "Telegram"
+msgstr "টেলিগ্রাম"
+
+msgid "Twitch"
+msgstr "টুইচ"
+
+msgid "Discord"
+msgstr "ডিসকর্ড"
+
+msgid "WhatsApp"
+msgstr "হোয়াটসঅ্যাপ"
+
+msgid "Snapchat"
+msgstr "স্ন্যাপচ্যাট"
+
+msgid "Threads"
+msgstr "থ্রেডস"
+
+msgid "Mastodon"
+msgstr "মাস্টোডন"
+
+msgid "Spotify"
+msgstr "স্পটিফাই"
+
+msgid "Bluesky"
+msgstr "ব্লুস্কাই"
+
+msgid "Flipboard"
+msgstr "ফ্লিপবোর্ড"
+
+msgid "Google News"
+msgstr "গুগল নিউজ"
+
+msgctxt "woocommerce"
+msgid "Your Rating:"
+msgstr "আপনার রেটিং:"
+
+msgctxt "woocommerce"
+msgid "Rate&hellip;"
+msgstr "রেটিং দিন&hellip;"
+
+msgctxt "woocommerce"
+msgid "Perfect"
+msgstr "চমৎকার"
+
+msgctxt "woocommerce"
+msgid "Good"
+msgstr "ভালো"
+
+msgctxt "woocommerce"
+msgid "Average"
+msgstr "মোটামুটি"
+
+msgctxt "woocommerce"
+msgid "Not that bad"
+msgstr "চলনসই"
+
+msgctxt "woocommerce"
+msgid "Very Poor"
+msgstr "খুব খারাপ"
+
+msgctxt "woocommerce"
+msgid "Add a review"
+msgstr "মতামত দিন"
+
+msgctxt "woocommerce"
+msgid "Be the first to review"
+msgstr "প্রথম মতামত দিন"
+
+msgid "View Cart"
+msgstr "কার্ট দেখুন"
+
+msgid "Shopping Cart"
+msgstr "শপিং কার্ট"
+
+msgctxt "woocommerce"
+msgid "Qty"
+msgstr "পরিমাণ"
+
+msgctxt "woocommerce"
+msgid "Price"
+msgstr "মূল্য"
+
+msgctxt "woocommerce"
+msgid "Total"
+msgstr "মোট"
+
+msgid "Link copied successfully!"
+msgstr "লিংক কপি হয়েছে!"
+
+msgid "Show More Social Sharing"
+msgstr "শেয়ারের আরও মাধ্যম দেখুন"
+
+msgid "Share on Facebook"
+msgstr "ফেসবুকে শেয়ার করুন"
+
+msgid "Twitter"
+msgstr "টুইটার"
+
+msgid "Share on X (Twitter)"
+msgstr "এক্সে (টুইটার) শেয়ার করুন"
+
+msgid "Share on Pinterest"
+msgstr "পিন্টারেস্টে শেয়ার করুন"
+
+msgid "Share on LinkedIn"
+msgstr "লিংকডইনে শেয়ার করুন"
+
+msgid "Share on Tumblr"
+msgstr "টাম্বলারে শেয়ার করুন"
+
+msgid "Share on VKontakte"
+msgstr "ভিকেতে শেয়ার করুন"
+
+msgid "Share via Email"
+msgstr "ইমেইলে শেয়ার করুন"
+
+msgid "Share on WhatsApp"
+msgstr "হোয়াটসঅ্যাপে শেয়ার করুন"
+
+msgid "Share on Reddit"
+msgstr "রেডিটে শেয়ার করুন"
+
+msgid "Share on Telegram"
+msgstr "টেলিগ্রামে শেয়ার করুন"
+
+msgid "Share on Threads"
+msgstr "থ্রেডসে শেয়ার করুন"
+
+msgid "Share on Bluesky"
+msgstr "ব্লুস্কাইয়ে শেয়ার করুন"
+
+msgid "Copy Link"
+msgstr "লিংক কপি"
+
+msgid "The Good"
+msgstr "ভালো দিক"
+
+msgid "The Bad"
+msgstr "মন্দ দিক"
+
+msgid "User Ratings"
+msgstr "পাঠকের রেটিং"
+
+msgid "%s Votes"
+msgstr "%sটি ভোট"
+
+msgid "(bbPress) SmartMag Login Widget"
+msgstr "(bbPress) SmartMag প্রবেশ উইজেট"
+
+msgctxt "bbPress"
+msgid "Don't have an account?"
+msgstr "অ্যাকাউন্ট নেই?"
+
+msgctxt "bbPress"
+msgid "Welcome back, "
+msgstr "আবার স্বাগতম, "
+
+msgctxt "bbPress"
+msgid "Edit Profile"
+msgstr "প্রোফাইল সম্পাদনা"
+
+msgctxt "bbPress"
+msgid "Subscriptions"
+msgstr "সাবস্ক্রিপশন"
+
+msgctxt "bbPress"
+msgid "Favorites"
+msgstr "পছন্দের তালিকা"
+
+msgid "Posts:"
+msgstr "সংবাদ:"

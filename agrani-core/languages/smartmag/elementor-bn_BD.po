@@ -1,0 +1,60 @@
+# Bengali texts for the "elementor" text domain.
+msgid ""
+msgstr ""
+"Language: bn_BD\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Share on Facebook"
+msgstr "ফেসবুকে শেয়ার করুন"
+
+msgid "Share on Twitter"
+msgstr "টুইটারে শেয়ার করুন"
+
+msgid "Pin it"
+msgstr "পিন করুন"
+
+msgid "Download"
+msgstr "ডাউনলোড"
+
+msgid "Download image"
+msgstr "ছবি ডাউনলোড করুন"
+
+msgid "Fullscreen"
+msgstr "পুরো পর্দা"
+
+msgid "Zoom"
+msgstr "বড় করুন"
+
+msgid "Share"
+msgstr "শেয়ার করুন"
+
+msgid "Play Video"
+msgstr "ভিডিও চালান"
+
+msgid "Previous"
+msgstr "পূর্ববর্তী"
+
+msgid "Next"
+msgstr "পরবর্তী"
+
+msgid "Close"
+msgstr "বন্ধ করুন"
+
+msgid "Previous slide"
+msgstr "আগের স্লাইড"
+
+msgid "Next slide"
+msgstr "পরের স্লাইড"
+
+msgid "This is the first slide"
+msgstr "এটি প্রথম স্লাইড"
+
+msgid "This is the last slide"
+msgstr "এটি শেষ স্লাইড"
+
+msgid "Go to slide"
+msgstr "স্লাইডে যান"
+
+msgid "Read More"
+msgstr "বিস্তারিত পড়ুন"
