@@ -21,6 +21,7 @@ class Agrani_Legacy {
 		add_action( 'elementor/widgets/register', array( __CLASS__, 'elementor_widgets' ), 99 );
 		add_action( 'elementor/elements/categories_registered', array( __CLASS__, 'elementor_category' ) );
 		add_action( 'wp_enqueue_scripts', array( __CLASS__, 'elementor_assets' ), 20 );
+		add_filter( 'agrani_theme_footer', array( __CLASS__, 'elementor_footer' ) );
 	}
 
 	public static function shortcodes() {
@@ -50,6 +51,16 @@ class Agrani_Legacy {
 			return '<li>' . $content . '</li>';
 		}
 		return ( $title ? '<p><strong>' . esc_html( $title ) . '</strong></p>' : '' ) . $content;
+	}
+
+	/** Renders the footer that was designed in Elementor and chosen in SmartMag's options. */
+	public static function elementor_footer( $html ) {
+		$options = (array) get_option( 'smartmag_theme_options', array() );
+		$id      = isset( $options['footer_custom'] ) ? absint( $options['footer_custom'] ) : 0;
+		if ( ! $id || 'publish' !== get_post_status( $id ) || ! did_action( 'elementor/loaded' ) || class_exists( 'SmartMag_Core' ) ) {
+			return $html;
+		}
+		return (string) \Elementor\Plugin::$instance->frontend->get_builder_content_for_display( $id, true );
 	}
 
 	public static function elementor_category( $manager ) {

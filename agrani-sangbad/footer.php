@@ -1,5 +1,11 @@
 <?php defined( 'ABSPATH' ) || exit; ?>
-<?php if ( ! agrani_theme_elementor_location( 'footer' ) ) : ?>
+<?php
+// Agrani Core supplies the footer already designed in Elementor, if the site has one.
+$agrani_footer = apply_filters( 'agrani_theme_footer', '' );
+if ( $agrani_footer ) :
+	echo '<footer>' . $agrani_footer . '</footer>'; // phpcs:ignore -- rendered by Elementor.
+elseif ( ! agrani_theme_elementor_location( 'footer' ) ) :
+	?>
 <footer class="site-footer">
 	<div class="wrap">
 		<?php if ( is_active_sidebar( 'footer-1' ) ) : ?>

@@ -1,7 +1,7 @@
 <?php
 /**
- * Plugin Name: Agrani Hotfix – SmartMag Block Endpoint
- * Description: Stops SmartMag's public block endpoint from returning unpublished posts or unlimited results. Safe to run on the live site while SmartMag is still active. Changes no data. Remove once SmartMag, smartmag-core and sphere-core are all gone.
+ * Plugin Name: Agrani Hotfix for SmartMag
+ * Description: Stops SmartMag's public block endpoint from returning unpublished posts or unlimited results, and repairs share icons overridden by the Use Any Font plugin. Safe to run on the live site while SmartMag is still active. Changes no data. Remove once SmartMag, smartmag-core and sphere-core are all gone.
  * Version: 1.0.0
  * Requires at least: 6.0
  * Requires PHP: 7.4
@@ -51,3 +51,14 @@ function agrani_hotfix_constrain_query( $query ) {
 	$query->set( 'nopaging', false );
 	$query->set( 'posts_per_archive_page', '' );
 }
+
+/**
+ * Use Any Font forces the Bengali typeface on every <a> with !important. SmartMag
+ * draws some share icons directly on <a>, so they turned into empty boxes.
+ */
+function agrani_hotfix_icon_font() {
+	if ( wp_style_is( 'smartmag-icons', 'enqueued' ) ) {
+		echo "<style id=\"agrani-hotfix-icons\">.tsi{font-family:'ts-icons'!important}</style>\n";
+	}
+}
+add_action( 'wp_head', 'agrani_hotfix_icon_font', 100 );

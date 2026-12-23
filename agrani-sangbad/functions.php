@@ -57,7 +57,7 @@ add_action(
 	function () {
 		$dir = get_template_directory_uri() . '/assets/';
 		wp_enqueue_style( 'agrani-theme', $dir . 'theme.css', array(), AGRANI_THEME_VERSION );
-		wp_add_inline_style( 'agrani-theme', ':root{--accent:' . sanitize_hex_color( get_theme_mod( 'agrani_accent', '#a3161d' ) ) . '}' );
+		wp_add_inline_style( 'agrani-theme', ':root{--accent:' . sanitize_hex_color( get_theme_mod( 'agrani_accent', '#c8141c' ) ) . '}' );
 		wp_enqueue_script( 'agrani-theme', $dir . 'theme.js', array(), AGRANI_THEME_VERSION, true );
 		if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
 			wp_enqueue_script( 'comment-reply' );
@@ -69,7 +69,7 @@ add_action(
 	'customize_register',
 	function ( $customizer ) {
 		$customizer->add_section( 'agrani', array( 'title' => 'Agrani Sangbad', 'priority' => 30 ) );
-		$customizer->add_setting( 'agrani_accent', array( 'default' => '#a3161d', 'sanitize_callback' => 'sanitize_hex_color' ) );
+		$customizer->add_setting( 'agrani_accent', array( 'default' => '#c8141c', 'sanitize_callback' => 'sanitize_hex_color' ) );
 		$customizer->add_control( new WP_Customize_Color_Control( $customizer, 'agrani_accent', array( 'label' => 'Accent colour', 'section' => 'agrani' ) ) );
 		$customizer->add_setting( 'agrani_footer_text', array( 'default' => '', 'sanitize_callback' => 'wp_kses_post' ) );
 		$customizer->add_control( 'agrani_footer_text', array( 'label' => 'Footer text (editor, address, contact)', 'section' => 'agrani', 'type' => 'textarea' ) );

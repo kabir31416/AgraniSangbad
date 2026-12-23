@@ -81,7 +81,7 @@ get_header();
 	<?php endif; ?>
 
 	<section class="agrani-news agrani-news--grid" style="--agrani-columns:3">
-		<h2 class="agrani-news__heading">প্রকাশিত সংবাদ</h2>
+		<div class="agrani-news__top"><h2 class="agrani-news__heading">প্রকাশিত সংবাদ</h2></div>
 		<?php if ( have_posts() ) : ?>
 			<div class="agrani-news__items">
 				<?php
