@@ -1,0 +1,158 @@
+<?php
+/**
+ * Fills in sharing metadata that nothing else on the site has printed.
+ *
+ * The finished <head> is inspected, so an SEO plugin always wins and no tag is
+ * ever duplicated, whichever SEO plugin is in use.
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+class Agrani_Meta {
+
+	private static $level = 0;
+
+	public static function init() {
+		add_action( 'wp_head', array( __CLASS__, 'start' ), PHP_INT_MIN );
+		add_action( 'wp_head', array( __CLASS__, 'finish' ), PHP_INT_MAX );
+	}
+
+	private static function applies() {
+		return is_singular( 'post' ) || ( is_author() && Agrani_Staff::is_public( get_queried_object_id() ) );
+	}
+
+	public static function start() {
+		if ( self::applies() ) {
+			ob_start();
+			self::$level = ob_get_level();
+		}
+	}
+
+	public static function finish() {
+		if ( ! self::$level ) {
+			return;
+		}
+		// Another plugin closed our buffer: the head is already sent, so print nothing extra.
+		if ( ob_get_level() !== self::$level ) {
+			self::$level = 0;
+			return;
+		}
+		$head        = (string) ob_get_clean();
+		self::$level = 0;
+		echo $head . self::missing_tags( $head ); // phpcs:ignore -- escaped in missing_tags().
+	}
+
+	private static function has( $head, $attribute, $name ) {
+		return (bool) preg_match( '/<meta[^>]+' . $attribute . '=["\']' . preg_quote( $name, '/' ) . '["\']/i', $head );
+	}
+
+	private static function missing_tags( $head ) {
+		$data = is_author() ? self::profile_data() : self::article_data();
+		$out  = "\n";
+
+		if ( ! preg_match( '/<link[^>]+rel=["\']canonical["\']/i', $head ) ) {
+			$out .= '<link rel="canonical" href="' . esc_url( $data['url'] ) . "\">\n";
+		}
+		if ( $data['description'] && ! self::has( $head, 'name', 'description' ) ) {
+			$out .= '<meta name="description" content="' . esc_attr( $data['description'] ) . "\">\n";
+		}
+
+		// If any Open Graph title exists, an SEO plugin owns the whole set.
+		if ( ! self::has( $head, 'property', 'og:title' ) ) {
+			foreach ( $data['og'] as $property => $content ) {
+				if ( '' !== (string) $content && ! self::has( $head, 'property', $property ) ) {
+					$out .= '<meta property="' . esc_attr( $property ) . '" content="' . esc_attr( $content ) . "\">\n";
+				}
+			}
+			if ( ! self::has( $head, 'name', 'twitter:card' ) ) {
+				$out .= '<meta name="twitter:card" content="' . ( empty( $data['og']['og:image'] ) ? 'summary' : 'summary_large_image' ) . "\">\n";
+			}
+		}
+
+		if ( false === stripos( $head, 'application/ld+json' ) ) {
+			$out .= '<script type="application/ld+json">' . wp_json_encode( $data['schema'], JSON_HEX_TAG | JSON_HEX_AMP | JSON_UNESCAPED_UNICODE ) . "</script>\n";
+		}
+		return $out;
+	}
+
+	private static function article_data() {
+		$post        = get_queried_object();
+		$url         = wp_get_canonical_url( $post ) ?: get_permalink( $post );
+		$title       = wp_strip_all_tags( get_the_title( $post ) );
+		$description = post_password_required( $post ) ? '' : wp_trim_words( wp_strip_all_tags( strip_shortcodes( $post->post_excerpt ?: $post->post_content ) ), 32, '…' );
+		$image       = wp_get_attachment_image_src( get_post_thumbnail_id( $post ), 'full' );
+		$byline      = agrani_staff_byline( $post->post_author );
+		$author      = array_filter( array( '@type' => 'Person', 'name' => $byline['name'], 'url' => $byline['url'], 'jobTitle' => $byline['designation'] ) );
+
+		return array(
+			'url'         => $url,
+			'description' => $description,
+			'og'          => array(
+				'og:type'                => 'article',
+				'og:site_name'           => get_bloginfo( 'name' ),
+				'og:title'               => $title,
+				'og:description'         => $description,
+				'og:url'                 => $url,
+				'og:image'               => $image ? $image[0] : '',
+				'og:image:width'         => $image ? $image[1] : '',
+				'og:image:height'        => $image ? $image[2] : '',
+				'article:published_time' => get_the_date( DATE_W3C, $post ),
+				'article:modified_time'  => get_the_modified_date( DATE_W3C, $post ),
+			),
+			'schema'      => array_filter(
+				array(
+					'@context'         => 'https://schema.org',
+					'@type'            => 'NewsArticle',
+					'headline'         => $title,
+					'description'      => $description,
+					'mainEntityOfPage' => $url,
+					'datePublished'    => get_the_date( DATE_W3C, $post ),
+					'dateModified'     => get_the_modified_date( DATE_W3C, $post ),
+					'image'            => $image ? array( $image[0] ) : null,
+					'author'           => $author,
+					'publisher'        => array( '@type' => 'Organization', 'name' => get_bloginfo( 'name' ), 'url' => home_url( '/' ) ),
+				)
+			),
+		);
+	}
+
+	private static function profile_data() {
+		$id     = get_queried_object_id();
+		$url    = get_author_posts_url( $id );
+		$name   = Agrani_Staff::name( $id );
+		$job    = Agrani_Staff::get( $id, 'designation' );
+		$bio    = Agrani_Staff::get( $id, 'short_bio' );
+		$photo  = Agrani_Staff::get( $id, 'photo_id' ) ? agrani_staff_photo_url( $id, 'large' ) : '';
+		$social = array();
+		foreach ( array( 'facebook', 'linkedin', 'twitter', 'instagram', 'website' ) as $key ) {
+			$social[] = Agrani_Staff::get( $id, $key );
+		}
+		return array(
+			'url'         => $url,
+			'description' => $bio,
+			'og'          => array(
+				'og:type'        => 'profile',
+				'og:site_name'   => get_bloginfo( 'name' ),
+				'og:title'       => $job ? "$name – $job" : $name,
+				'og:description' => $bio,
+				'og:url'         => $url,
+				'og:image'       => $photo,
+			),
+			'schema'      => array(
+				'@context'   => 'https://schema.org',
+				'@type'      => 'ProfilePage',
+				'mainEntity' => array_filter(
+					array(
+						'@type'       => 'Person',
+						'name'        => $name,
+						'jobTitle'    => $job,
+						'description' => $bio,
+						'url'         => $url,
+						'image'       => $photo,
+						'sameAs'      => array_values( array_filter( $social ) ),
+					)
+				),
+			),
+		);
+	}
+}

@@ -25,8 +25,8 @@ and **re‑executes the main query merging the caller's query vars but never for
 `post_status => publish`**. Because `admin-ajax.php` runs in `is_admin() === true`
 context, `WP_Query` then returns **all statuses**.
 
-**Proven impact:** An anonymous `GET` to
-`/wp-admin/admin-ajax.php?action=bunyad_block&block[id]=grid&block[props][query_type]=section&block[props][section_query][query_type]=main-custom&block[props][posts]=20`
+**Proven impact:** A single anonymous request to that endpoint (exact request withheld:
+this repository is public and the live site runs this theme)
 returned the **titles and full post content** of seeded `draft`, `pending` and `future`
 (scheduled) posts. For a news portal this means **embargoed/scheduled stories and
 unpublished drafts can be read before publication** by anyone. (The dedicated `custom`
@@ -40,12 +40,14 @@ it directly in a fork, or neutralise it from a companion plugin via the
 `bunyad_block_query_args` filter (force `post_status=publish` when `!is_user_logged_in()`
 / `!current_user_can('read_private_posts')`). Report upstream to ThemeSphere as well.
 
+**Mitigation available:** the `agrani-hotfix` plugin in this repository.
+
 ### R2 — MEDIUM **(reproduced): `posts` cap bypass → resource‑exhaustion / scraping**
 
 **Where:** `blocks/ajax.php` caps posts with `min(intval($props['posts']), 100)`.
 
 **What happens:** `min(intval(-1), 100)` is `-1`, which `WP_Query` treats as **unlimited**.
-A request with `block[props][posts]=-1` returned **all** posts (130 in the sandbox;
+A request with a negative post count returned **all** posts (130 in the sandbox;
 unbounded on a real site) in a single response.
 
 **Impact:** Cheap DoS / mass content scraping — one request can force rendering of the
