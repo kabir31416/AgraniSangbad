@@ -1,0 +1,14 @@
+.agrani-edit form{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.agrani-box{background:#fff;border:1px solid #c3c4c7;padding:4px 16px 16px;margin-bottom:16px;overflow-wrap:anywhere}
+.agrani-box label{display:block;font-weight:600}
+.agrani-box select,.agrani-box input[type=text]{width:100%}
+.agrani-photo img{display:block;width:96px;height:96px;object-fit:cover;margin-bottom:8px;border-radius:4px}
+.agrani-photo--logo img{width:auto;max-width:240px;height:auto}
+.agrani-photo img[hidden]{display:none}
+.agrani-thumb{object-fit:cover;border-radius:4px}
+.agrani-remove{color:#b32d2e}
+.agrani-state{display:inline-block;padding:2px 8px;border-radius:3px;background:#dcdcde;color:#2c3338}
+.agrani-state--public{background:#d5efdc;color:#0a4b1e}
+.agrani-state--hidden{background:#f7dcdc;color:#7a1515}
+.toplevel_page_agrani-staff .column-photo{width:60px}
+@media (max-width:960px){.agrani-edit form{grid-template-columns:1fr}}
