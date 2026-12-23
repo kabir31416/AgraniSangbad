@@ -336,8 +336,8 @@ class Agrani_Admin {
 					<tr><th scope="row"><?php esc_html_e( 'Editors', 'agrani-core' ); ?></th><td><label><input type="checkbox" name="allow_editors" value="1" <?php checked( $settings['allow_editors'] ); ?>> <?php esc_html_e( 'Allow Editors to manage staff profiles', 'agrani-core' ); ?></label>
 						<p class="description"><?php esc_html_e( 'Editors can never edit an administrator profile or change these settings.', 'agrani-core' ); ?></p></td></tr>
 					<tr><th scope="row"><label for="agrani-language"><?php esc_html_e( 'Interface language', 'agrani-core' ); ?></label></th><td><select id="agrani-language" name="language"><?php self::options( array( 'bn' => __( 'Bengali', 'agrani-core' ), 'site' => __( 'Same as the WordPress site language', 'agrani-core' ) ), $settings['language'] ); ?></select>
-						<p class="description"><?php esc_html_e( 'Applies to the public site and the sign-in screen. Each person\'s own dashboard language is respected.', 'agrani-core' ); ?></p></td></tr>
-					<tr><th scope="row"><?php esc_html_e( 'Dashboard branding', 'agrani-core' ); ?></th><td><label><input type="checkbox" name="white_label" value="1" <?php checked( $settings['white_label'] ); ?>> <?php esc_html_e( 'Use Agrani Sangbad branding and newsroom widgets', 'agrani-core' ); ?></label></td></tr>
+						<p class="description"><?php esc_html_e( 'Applies to the public site only. The dashboard follows WordPress\'s own language settings.', 'agrani-core' ); ?></p></td></tr>
+					<tr><th scope="row"><?php esc_html_e( 'News page', 'agrani-core' ); ?></th><td><label><input type="checkbox" name="news_page" value="1" <?php checked( $settings['news_page'] ); ?>> <?php esc_html_e( 'Use the improved news page (off: SmartMag\'s own news page)', 'agrani-core' ); ?></label></td></tr>
 					<tr><th scope="row"><?php esc_html_e( 'Default sharing image', 'agrani-core' ); ?></th><td>
 						<?php $share = $settings['share_image_id'] ? wp_get_attachment_image_url( $settings['share_image_id'], 'medium' ) : ''; ?>
 						<div class="agrani-photo agrani-photo--logo" data-default=""><img src="<?php echo esc_url( $share ); ?>" alt=""<?php echo $share ? '' : ' hidden'; ?>>
@@ -381,7 +381,7 @@ class Agrani_Admin {
 				'card_logo_id'   => $image( 'card_logo_id' ),
 				'share_image_id' => $image( 'share_image_id' ),
 				'language'       => 'site' === ( $_POST['language'] ?? '' ) ? 'site' : 'bn',
-				'white_label'    => empty( $_POST['white_label'] ) ? 0 : 1,
+				'news_page'      => empty( $_POST['news_page'] ) ? 0 : 1,
 			),
 			false
 		);

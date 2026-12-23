@@ -1,0 +1,470 @@
+# Bengali texts for the "default" text domain.
+msgid ""
+msgstr ""
+"Language: bn_BD\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "No Comments"
+msgstr "মন্তব্য নেই"
+
+msgid "1 Comment"
+msgstr "১টি মন্তব্য"
+
+msgid "%s Comment"
+msgid_plural "%s Comments"
+msgstr[0] "%sটি মন্তব্য"
+msgstr[1] "%sটি মন্তব্য"
+
+msgid "% Comments"
+msgstr "%টি মন্তব্য"
+
+msgid "No Comments<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "মন্তব্য নেই<span class=\"screen-reader-text\"> %s-এ</span>"
+
+msgid "Protected: %s"
+msgstr "সুরক্ষিত: %s"
+
+msgid "Private: %s"
+msgstr "ব্যক্তিগত: %s"
+
+msgid "This content is password protected. To view it please enter your password below:"
+msgstr "লেখাটি পাসওয়ার্ড দিয়ে সুরক্ষিত। পড়তে নিচে পাসওয়ার্ড দিন:"
+
+msgid "This content is password-protected. To view it, please enter the password below."
+msgstr "লেখাটি পাসওয়ার্ড দিয়ে সুরক্ষিত। পড়তে নিচে পাসওয়ার্ড দিন।"
+
+msgid "Password:"
+msgstr "পাসওয়ার্ড:"
+
+msgctxt "post password form"
+msgid "Enter"
+msgstr "প্রবেশ করুন"
+
+msgid "There is no excerpt because this is a protected post."
+msgstr "লেখাটি সুরক্ষিত, তাই সারসংক্ষেপ দেখানো হচ্ছে না।"
+
+msgid "You must be <a href=\"%s\">logged in</a> to post a comment."
+msgstr "মন্তব্য করতে <a href=\"%s\">প্রবেশ করুন</a>।"
+
+msgid "Log in to Reply"
+msgstr "জবাব দিতে প্রবেশ করুন"
+
+msgid "Log in to leave a Comment"
+msgstr "মন্তব্য করতে প্রবেশ করুন"
+
+msgid "Leave a Comment"
+msgstr "মন্তব্য করুন"
+
+msgid "Reply to %s"
+msgstr "%s-এর জবাব দিন"
+
+msgid "Your comment is awaiting moderation."
+msgstr "আপনার মন্তব্য অনুমোদনের অপেক্ষায় আছে।"
+
+msgid "Your email address will not be published."
+msgstr "আপনার ইমেইল প্রকাশ করা হবে না।"
+
+msgid "Required fields are marked %s"
+msgstr "%s চিহ্নিত ঘরগুলো পূরণ করা আবশ্যক"
+
+msgid "Anonymous"
+msgstr "নাম প্রকাশে অনিচ্ছুক"
+
+msgid "Search"
+msgstr "খুঁজুন"
+
+msgid "Search for:"
+msgstr "খুঁজুন:"
+
+msgctxt "label"
+msgid "Search for:"
+msgstr "খুঁজুন:"
+
+msgctxt "placeholder"
+msgid "Search &hellip;"
+msgstr "খুঁজুন &hellip;"
+
+msgctxt "submit button"
+msgid "Search"
+msgstr "খুঁজুন"
+
+msgid "Pages:"
+msgstr "পাতা:"
+
+msgid "Page"
+msgstr "পাতা"
+
+msgid "Page %s"
+msgstr "পাতা %s"
+
+msgid "Next page"
+msgstr "পরের পাতা"
+
+msgid "Previous page"
+msgstr "আগের পাতা"
+
+msgid "&laquo; Previous"
+msgstr "&laquo; পূর্ববর্তী"
+
+msgid "Next &raquo;"
+msgstr "পরবর্তী &raquo;"
+
+msgid "Previous"
+msgstr "পূর্ববর্তী"
+
+msgid "Next"
+msgstr "পরবর্তী"
+
+msgid "Posts pagination"
+msgstr "সংবাদের পাতা"
+
+msgid "Posts navigation"
+msgstr "সংবাদের পাতা"
+
+msgid "Comments navigation"
+msgstr "মন্তব্যের পাতা"
+
+msgid "Older posts"
+msgstr "আগের সংবাদ"
+
+msgid "Newer posts"
+msgstr "পরের সংবাদ"
+
+msgid "Comment navigation"
+msgstr "মন্তব্যের পাতা"
+
+msgid "Posts"
+msgstr "সংবাদ"
+
+msgid "Recent Posts"
+msgstr "সাম্প্রতিক সংবাদ"
+
+msgid "Recent Comments"
+msgstr "সাম্প্রতিক মন্তব্য"
+
+msgid "Archives"
+msgstr "আর্কাইভ"
+
+msgid "Categories"
+msgstr "বিভাগসমূহ"
+
+msgid "Tags"
+msgstr "বিষয়"
+
+msgid "Pages"
+msgstr "পাতাসমূহ"
+
+msgid "Calendar"
+msgstr "দিনপঞ্জি"
+
+msgid "Select Month"
+msgstr "মাস বেছে নিন"
+
+msgid "Select Category"
+msgstr "বিভাগ বেছে নিন"
+
+msgid "No categories"
+msgstr "বিভাগ নেই"
+
+msgid "Uncategorized"
+msgstr "অন্যান্য"
+
+msgid "Page not found"
+msgstr "পাতাটি পাওয়া যায়নি"
+
+msgid "Search Results for &#8220;%s&#8221;"
+msgstr "&#8220;%s&#8221; খুঁজে পাওয়া ফলাফল"
+
+msgid "Read more"
+msgstr "বিস্তারিত পড়ুন"
+
+msgid "(more&hellip;)"
+msgstr "(আরও&hellip;)"
+
+msgid "Continue reading"
+msgstr "আরও পড়ুন"
+
+msgid "Posts by %s"
+msgstr "%s-এর সব লেখা"
+
+msgid "Visit %s&#8217;s website"
+msgstr "%s-এর ওয়েবসাইট দেখুন"
+
+msgid "View all posts by %s"
+msgstr "%s-এর সব লেখা দেখুন"
+
+msgid "View all posts in %s"
+msgstr "%s বিভাগের সব সংবাদ"
+
+msgid "Edit This"
+msgstr "সম্পাদনা"
+
+msgid "(Edit)"
+msgstr "(সম্পাদনা)"
+
+msgid "Log in"
+msgstr "প্রবেশ করুন"
+
+msgid "Log out"
+msgstr "বের হোন"
+
+msgid "Download"
+msgstr "ডাউনলোড"
+
+msgid "Untitled"
+msgstr "শিরোনামহীন"
+
+msgid "(no title)"
+msgstr "(শিরোনাম নেই)"
+
+msgid "Skip to content"
+msgstr "মূল অংশে যান"
+
+msgid "Close"
+msgstr "বন্ধ করুন"
+
+msgid "Menu"
+msgstr "মেনু"
+
+msgid "Share"
+msgstr "শেয়ার করুন"
+
+msgid "January"
+msgstr "জানুয়ারি"
+
+msgid "February"
+msgstr "ফেব্রুয়ারি"
+
+msgid "March"
+msgstr "মার্চ"
+
+msgid "April"
+msgstr "এপ্রিল"
+
+msgid "May"
+msgstr "মে"
+
+msgid "June"
+msgstr "জুন"
+
+msgid "July"
+msgstr "জুলাই"
+
+msgid "August"
+msgstr "আগস্ট"
+
+msgid "September"
+msgstr "সেপ্টেম্বর"
+
+msgid "October"
+msgstr "অক্টোবর"
+
+msgid "November"
+msgstr "নভেম্বর"
+
+msgid "December"
+msgstr "ডিসেম্বর"
+
+msgid "Sunday"
+msgstr "রবিবার"
+
+msgid "Monday"
+msgstr "সোমবার"
+
+msgid "Tuesday"
+msgstr "মঙ্গলবার"
+
+msgid "Wednesday"
+msgstr "বুধবার"
+
+msgid "Thursday"
+msgstr "বৃহস্পতিবার"
+
+msgid "Friday"
+msgstr "শুক্রবার"
+
+msgid "Saturday"
+msgstr "শনিবার"
+
+msgid "Sun"
+msgstr "রবি"
+
+msgid "Mon"
+msgstr "সোম"
+
+msgid "Tue"
+msgstr "মঙ্গল"
+
+msgid "Wed"
+msgstr "বুধ"
+
+msgid "Thu"
+msgstr "বৃহঃ"
+
+msgid "Fri"
+msgstr "শুক্র"
+
+msgid "Sat"
+msgstr "শনি"
+
+msgctxt "genitive"
+msgid "January"
+msgstr "জানুয়ারি"
+
+msgctxt "genitive"
+msgid "February"
+msgstr "ফেব্রুয়ারি"
+
+msgctxt "genitive"
+msgid "March"
+msgstr "মার্চ"
+
+msgctxt "genitive"
+msgid "April"
+msgstr "এপ্রিল"
+
+msgctxt "genitive"
+msgid "May"
+msgstr "মে"
+
+msgctxt "genitive"
+msgid "June"
+msgstr "জুন"
+
+msgctxt "genitive"
+msgid "July"
+msgstr "জুলাই"
+
+msgctxt "genitive"
+msgid "August"
+msgstr "আগস্ট"
+
+msgctxt "genitive"
+msgid "September"
+msgstr "সেপ্টেম্বর"
+
+msgctxt "genitive"
+msgid "October"
+msgstr "অক্টোবর"
+
+msgctxt "genitive"
+msgid "November"
+msgstr "নভেম্বর"
+
+msgctxt "genitive"
+msgid "December"
+msgstr "ডিসেম্বর"
+
+msgctxt "January abbreviation"
+msgid "Jan"
+msgstr "জানু"
+
+msgctxt "February abbreviation"
+msgid "Feb"
+msgstr "ফেব্রু"
+
+msgctxt "March abbreviation"
+msgid "Mar"
+msgstr "মার্চ"
+
+msgctxt "April abbreviation"
+msgid "Apr"
+msgstr "এপ্রিল"
+
+msgctxt "May abbreviation"
+msgid "May"
+msgstr "মে"
+
+msgctxt "June abbreviation"
+msgid "Jun"
+msgstr "জুন"
+
+msgctxt "July abbreviation"
+msgid "Jul"
+msgstr "জুলাই"
+
+msgctxt "August abbreviation"
+msgid "Aug"
+msgstr "আগস্ট"
+
+msgctxt "September abbreviation"
+msgid "Sep"
+msgstr "সেপ্ট"
+
+msgctxt "October abbreviation"
+msgid "Oct"
+msgstr "অক্টো"
+
+msgctxt "November abbreviation"
+msgid "Nov"
+msgstr "নভে"
+
+msgctxt "December abbreviation"
+msgid "Dec"
+msgstr "ডিসে"
+
+msgctxt "Sunday initial"
+msgid "S"
+msgstr "র"
+
+msgctxt "Monday initial"
+msgid "M"
+msgstr "সো"
+
+msgctxt "Tuesday initial"
+msgid "T"
+msgstr "ম"
+
+msgctxt "Wednesday initial"
+msgid "W"
+msgstr "বু"
+
+msgctxt "Thursday initial"
+msgid "T"
+msgstr "বৃ"
+
+msgctxt "Friday initial"
+msgid "F"
+msgstr "শু"
+
+msgctxt "Saturday initial"
+msgid "S"
+msgstr "শ"
+
+msgid "am"
+msgstr "পূর্বাহ্ণ"
+
+msgid "pm"
+msgstr "অপরাহ্ণ"
+
+msgid "AM"
+msgstr "পূর্বাহ্ণ"
+
+msgid "PM"
+msgstr "অপরাহ্ণ"
+
+msgctxt "widgets"
+msgid "%1$s on %2$s"
+msgstr "%2$s: %1$s"
+
+msgid "%1$s %2$s Feed"
+msgstr "%1$s %2$s ফিড"
+
+msgid "%1$s %2$s Comments Feed"
+msgstr "%1$s %2$s মন্তব্যের ফিড"
+
+msgid "%1$s %2$s %3$s Comments Feed"
+msgstr "%1$s %2$s %3$s মন্তব্যের ফিড"
+
+msgid "%1$s %2$s %3$s Category Feed"
+msgstr "%1$s %2$s %3$s বিভাগের ফিড"
+
+msgid "%1$s %2$s %3$s Tag Feed"
+msgstr "%1$s %2$s %3$s বিষয়ের ফিড"
+
+msgid "%1$s %2$s Posts by %3$s Feed"
+msgstr "%1$s %2$s %3$s-এর লেখার ফিড"
+
+msgid "%1$s %2$s Search Results for &#8220;%3$s&#8221; Feed"
+msgstr "%1$s %2$s &#8220;%3$s&#8221; অনুসন্ধানের ফিড"

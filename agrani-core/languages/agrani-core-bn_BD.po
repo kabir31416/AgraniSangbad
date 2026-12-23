@@ -170,16 +170,16 @@ msgid "Same as the WordPress site language"
 msgstr "ওয়ার্ডপ্রেস সাইটের ভাষা অনুযায়ী"
 
 #: includes/class-admin.php
-msgid "Applies to the public site and the sign-in screen. Each person's own dashboard language is respected."
-msgstr "ওয়েবসাইট ও লগইন পাতার জন্য প্রযোজ্য। ড্যাশবোর্ডে প্রত্যেকের নিজের বেছে নেওয়া ভাষাই থাকবে।"
+msgid "Applies to the public site only. The dashboard follows WordPress's own language settings."
+msgstr "শুধু পাঠকের দেখা সাইটে প্রযোজ্য। ড্যাশবোর্ড ওয়ার্ডপ্রেসের নিজস্ব ভাষা সেটিং মেনে চলে।"
 
 #: includes/class-admin.php
-msgid "Dashboard branding"
-msgstr "ড্যাশবোর্ডের ব্র্যান্ডিং"
+msgid "News page"
+msgstr "সংবাদের পাতা"
 
 #: includes/class-admin.php
-msgid "Use Agrani Sangbad branding and newsroom widgets"
-msgstr "অগ্রণী সংবাদের ব্র্যান্ডিং ও বার্তাকক্ষের উইজেট ব্যবহার করুন"
+msgid "Use the improved news page (off: SmartMag's own news page)"
+msgstr "উন্নত সংবাদ পাতা ব্যবহার করুন (বন্ধ থাকলে SmartMag-এর নিজস্ব পাতা)"
 
 #: includes/class-admin.php
 msgid "Default sharing image"
@@ -257,262 +257,6 @@ msgstr "নেই"
 msgid "Choose a snapshot file downloaded from this page."
 msgstr "এই পাতা থেকে নামানো একটি তথ্যফাইল বেছে নিন।"
 
-#: includes/class-ads.php
-msgid "Below the main menu"
-msgstr "প্রধান মেনুর নিচে"
-
-#: includes/class-ads.php
-msgid "Before the article text"
-msgstr "সংবাদের লেখার আগে"
-
-#: includes/class-ads.php
-msgid "Inside the article text"
-msgstr "সংবাদের লেখার ভেতরে"
-
-#: includes/class-ads.php
-msgid "After the article text"
-msgstr "সংবাদের লেখার শেষে"
-
-#: includes/class-ads.php
-msgid "Top of the sidebar"
-msgstr "সাইডবারের ওপরে"
-
-#: includes/class-ads.php
-msgid "Above the footer"
-msgstr "ফুটারের ওপরে"
-
-#: includes/class-ads.php
-msgid "Advertisement"
-msgstr "বিজ্ঞাপন"
-
-#: includes/class-ads.php
-msgid "Advertisements"
-msgstr "বিজ্ঞাপন ব্যবস্থাপনা"
-
-#: includes/class-ads.php
-msgid "Paste the code from your advertising network, or an image link. An empty box shows nothing. Used by the AgraniSangbad theme."
-msgstr "বিজ্ঞাপনের কোড অথবা লিংকসহ ছবির কোড এখানে দিন। ঘর খালি থাকলে কিছু দেখা যাবে না। AgraniSangbad থিমে এগুলো ব্যবহৃত হয়।"
-
-#: includes/class-ads.php
-msgid "Your account may not save HTML code, so these boxes are read-only."
-msgstr "আপনার অ্যাকাউন্টের এইচটিএমএল কোড সংরক্ষণের অনুমতি নেই, তাই ঘরগুলো শুধু দেখা যাবে।"
-
-#: includes/class-ads.php
-msgid "Show after paragraph"
-msgstr "যত নম্বর অনুচ্ছেদের পরে"
-
-#: includes/class-ads.php
-msgid "Advertisements saved."
-msgstr "বিজ্ঞাপন সংরক্ষিত হয়েছে।"
-
-#: includes/class-brand.php
-msgid "Newsroom sign-in"
-msgstr "বার্তাকক্ষে প্রবেশ"
-
-#: includes/class-brand.php
-msgid "About WordPress"
-msgstr "ওয়ার্ডপ্রেস সম্পর্কে"
-
-#: includes/class-brand.php
-msgid "%s newsroom dashboard, powered by WordPress"
-msgstr "%s বার্তাকক্ষ ড্যাশবোর্ড, ওয়ার্ডপ্রেসে পরিচালিত"
-
-#: includes/class-brand.php
-msgid "Dashboard"
-msgstr "ড্যাশবোর্ড"
-
-#: includes/class-brand.php
-msgid "Media"
-msgstr "মিডিয়া"
-
-#: includes/class-brand.php
-msgid "Comments"
-msgstr "মন্তব্য"
-
-#: includes/class-brand.php
-msgid "Pages"
-msgstr "পাতা"
-
-#: includes/class-brand.php
-msgid "Appearance"
-msgstr "সাইটের সাজ"
-
-#: includes/class-brand.php
-msgid "Plugins"
-msgstr "প্লাগইন"
-
-#: includes/class-brand.php
-msgid "User accounts"
-msgstr "ব্যবহারকারী"
-
-#: includes/class-brand.php
-msgid "My account"
-msgstr "আমার অ্যাকাউন্ট"
-
-#: includes/class-brand.php
-msgid "Tools"
-msgstr "টুলস"
-
-#: includes/class-brand.php
-msgid "Settings"
-msgstr "সেটিংস"
-
-#: includes/class-brand.php
-msgid "News"
-msgstr "সংবাদ"
-
-#: includes/class-brand.php
-msgid "News story"
-msgstr "সংবাদ"
-
-#: includes/class-brand.php
-msgid "Add news"
-msgstr "নতুন সংবাদ"
-
-#: includes/class-brand.php
-msgid "Edit news"
-msgstr "সংবাদ সম্পাদনা"
-
-#: includes/class-brand.php
-msgid "New story"
-msgstr "নতুন সংবাদ"
-
-#: includes/class-brand.php
-msgid "View news"
-msgstr "সংবাদ দেখুন"
-
-#: includes/class-brand.php
-msgid "Search news"
-msgstr "সংবাদ খুঁজুন"
-
-#: includes/class-brand.php
-msgid "No news found."
-msgstr "কোনো সংবাদ পাওয়া যায়নি।"
-
-#: includes/class-brand.php
-msgid "No news found in Trash."
-msgstr "ট্র্যাশে কোনো সংবাদ নেই।"
-
-#: includes/class-brand.php
-msgid "All news"
-msgstr "সকল সংবাদ"
-
-#: includes/class-dashboard.php
-msgid "News at a glance"
-msgstr "এক নজরে সংবাদ"
-
-#: includes/class-dashboard.php
-msgid "Latest published news"
-msgstr "সর্বশেষ প্রকাশিত সংবাদ"
-
-#: includes/class-dashboard.php
-msgid "Quick news"
-msgstr "দ্রুত সংবাদ প্রকাশ"
-
-#: includes/class-dashboard.php
-msgid "Recent changes"
-msgstr "সাম্প্রতিক কার্যক্রম"
-
-#: includes/class-dashboard.php
-msgid "Write news"
-msgstr "সংবাদ লিখুন"
-
-#: includes/class-dashboard.php
-msgid "View site"
-msgstr "সাইট দেখুন"
-
-#: includes/class-dashboard.php
-msgid "My drafts"
-msgstr "আমার খসড়া"
-
-#: includes/class-dashboard.php
-msgid "Draft news"
-msgstr "খসড়া সংবাদ"
-
-#: includes/class-dashboard.php
-msgid "My news awaiting review"
-msgstr "আমার অপেক্ষমাণ সংবাদ"
-
-#: includes/class-dashboard.php
-msgid "News awaiting review"
-msgstr "অপেক্ষমাণ সংবাদ"
-
-#: includes/class-dashboard.php
-msgid "My scheduled news"
-msgstr "আমার নির্ধারিত সংবাদ"
-
-#: includes/class-dashboard.php
-msgid "Scheduled news"
-msgstr "নির্ধারিত সংবাদ"
-
-#: includes/class-dashboard.php
-msgid "Total news"
-msgstr "মোট সংবাদ"
-
-#: includes/class-dashboard.php
-msgid "Writers and staff"
-msgstr "লেখক ও স্টাফ"
-
-#: includes/class-dashboard.php
-msgid "(no title)"
-msgstr "(শিরোনাম নেই)"
-
-#: includes/class-dashboard.php
-msgid "Published"
-msgstr "প্রকাশিত"
-
-#: includes/class-dashboard.php
-msgid "Draft"
-msgstr "খসড়া"
-
-#: includes/class-dashboard.php
-msgid "Awaiting review"
-msgstr "অপেক্ষমাণ"
-
-#: includes/class-dashboard.php
-msgid "Scheduled"
-msgstr "নির্ধারিত"
-
-#: includes/class-dashboard.php
-msgid "Headline"
-msgstr "শিরোনাম"
-
-#: includes/class-dashboard.php
-msgid "News text"
-msgstr "সংবাদের লেখা"
-
-#: includes/class-dashboard.php
-msgid "Category"
-msgstr "ক্যাটাগরি"
-
-#: includes/class-dashboard.php
-msgid "Publish"
-msgstr "প্রকাশ করুন"
-
-#: includes/class-dashboard.php
-msgid "Send for review"
-msgstr "পর্যালোচনার জন্য পাঠান"
-
-#: includes/class-dashboard.php
-msgid "Save draft"
-msgstr "খসড়া রাখুন"
-
-#: includes/class-dashboard.php
-msgid "Enter a headline and the news text."
-msgstr "শিরোনাম ও সংবাদের লেখা দিন।"
-
-#: includes/class-dashboard.php
-msgid "News published. Add a featured image so it looks right when shared."
-msgstr "সংবাদ প্রকাশিত হয়েছে। শেয়ারে ঠিকমতো দেখাতে একটি ফিচার ছবি যোগ করুন।"
-
-#: includes/class-dashboard.php
-msgid "Sent for review."
-msgstr "পর্যালোচনার জন্য পাঠানো হয়েছে।"
-
-#: includes/class-dashboard.php
-msgid "Draft saved."
-msgstr "খসড়া সংরক্ষিত হয়েছে।"
-
 #: includes/class-qr.php
 msgid "Link copied"
 msgstr "লিংক কপি হয়েছে"
@@ -536,6 +280,10 @@ msgstr "প্রিন্ট"
 #: includes/class-qr.php
 msgid "Copy link"
 msgstr "লিংক কপি"
+
+#: includes/class-smartmag.php
+msgid "Latest"
+msgstr "সর্বশেষ"
 
 #: includes/class-staff-table.php
 msgid "Full name"
@@ -580,6 +328,10 @@ msgstr "সীমিত"
 #: includes/class-staff-table.php
 msgid "Hidden"
 msgstr "গোপন"
+
+#: includes/class-staff-table.php
+msgid "Draft"
+msgstr "খসড়া"
 
 #: includes/class-staff-table.php
 msgid "Filter"
@@ -774,8 +526,16 @@ msgid "All categories"
 msgstr "সব ক্যাটাগরি"
 
 #: includes/elementor-widgets.php
+msgid "News"
+msgstr "সংবাদ"
+
+#: includes/elementor-widgets.php
 msgid "Heading"
 msgstr "শিরোনাম"
+
+#: includes/elementor-widgets.php
+msgid "Category"
+msgstr "ক্যাটাগরি"
 
 #: includes/elementor-widgets.php
 msgid "Layout"

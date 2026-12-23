@@ -8,7 +8,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'AGRANI_THEME_VERSION', '2.0.0' );
+define( 'AGRANI_THEME_VERSION', '2.0.1' );
 
 require_once get_template_directory() . '/inc/language.php';
 require_once get_template_directory() . '/inc/settings.php';
@@ -95,6 +95,22 @@ add_action(
 			wp_enqueue_script( 'comment-reply' );
 		}
 	}
+);
+
+/*
+ * SmartMag Core starts under any theme, then calls theme code that only SmartMag
+ * has, which stops the page with a fatal error. While this theme is active it is
+ * not started. The plugin, its settings and its widgets stay stored for a return
+ * to SmartMag. The plugin queues its start at priority 1, to run at priority 10.
+ */
+add_action(
+	'after_setup_theme',
+	function () {
+		if ( class_exists( 'SmartMag_Core', false ) && is_callable( array( 'SmartMag_Core', 'instance' ) ) ) {
+			remove_action( 'after_setup_theme', array( SmartMag_Core::instance(), 'init' ) );
+		}
+	},
+	5
 );
 
 // The regular weight is needed for the first paint of every page.

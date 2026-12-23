@@ -1,0 +1,58 @@
+# Bengali texts for the "sphere-core" text domain.
+msgid ""
+msgstr ""
+"Language: bn_BD\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "breadcrumbs"
+msgid "Home"
+msgstr "প্রচ্ছদ"
+
+msgctxt "breadcrumbs"
+msgid "Search Results for \"%s\""
+msgstr "“%s” খুঁজে পাওয়া ফলাফল"
+
+msgctxt "breadcrumbs"
+msgid "Error 404"
+msgstr "পাতা পাওয়া যায়নি"
+
+msgctxt "breadcrumbs"
+msgid "Category: \"%s\""
+msgstr "%s"
+
+msgctxt "breadcrumbs"
+msgid "Archive for \"%s\""
+msgstr "%s আর্কাইভ"
+
+msgctxt "breadcrumbs"
+msgid "Posts Tagged \"%s\""
+msgstr "বিষয়: %s"
+
+msgctxt "breadcrumbs"
+msgid "Author: %s"
+msgstr "প্রতিবেদক: %s"
+
+msgid "Facebook"
+msgstr "ফেসবুক"
+
+msgid "Twitter"
+msgstr "টুইটার"
+
+msgid "YouTube"
+msgstr "ইউটিউব"
+
+msgid "Instagram"
+msgstr "ইনস্টাগ্রাম"
+
+msgid "Vimeo"
+msgstr "ভিমিও"
+
+msgid "Pinterest"
+msgstr "পিন্টারেস্ট"
+
+msgid "X (Twitter)"
+msgstr "এক্স (টুইটার)"
+
+msgid "Telegram"
+msgstr "টেলিগ্রাম"

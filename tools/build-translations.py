@@ -9,7 +9,7 @@ Fails when a source string has no translation or a placeholder differs.
 import pathlib, re, struct, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-JOBS = [('agranisangbad', 'agranisangbad', 'bn_BD'), ('agrani-core', 'agrani-core', 'agrani-core-bn_BD')]
+JOBS = [('agrani-core', 'agrani-core', 'agrani-core-bn_BD')]
 CALL = re.compile(r"\b(?:__|_e|esc_html__|esc_html_e|esc_attr__|esc_attr_e)\(\s*'((?:[^'\\]|\\.)*)'\s*,\s*'([\w-]+)'\s*\)")
 quote = lambda s: '"' + s.replace('\\', '\\\\').replace('"', '\\"').replace('\n', '\\n') + '"'
 unquote = lambda s: s.replace('\\n', '\n').replace('\\"', '"').replace('\\\\', '\\')
